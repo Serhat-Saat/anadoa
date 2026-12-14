@@ -478,6 +478,46 @@ function initNavigation() {
   // SEARCH_INDEX_START
   const searchIndex = [
     {
+      "title": "Türkische Kräuter auf Deutsch: Lexikon A–Z",
+      "description": "Kekik, Adaçayı, Ihlamur & über 40 weitere türkische Kräuter- und Gewürznamen mit deutscher Übersetzung, botanischem Namen und Verwendung...",
+      "h1": "Türkische Kräuter auf Deutsch: Das große Lexikon von A bis Z",
+      "url": "tuerkische-kraeuter-auf-deutsch-lexikon.html",
+      "image": "assets/magazin_anatolische_heilpflanzen_hero.webp",
+      "category": "Ratgeber & Wissen",
+      "keywords": "türkische kräuter auf deutsch, kekik, adaçayı, ıhlamur, kuşburnu, bitki çayı, kräuter almanca, gewürze türkisch deutsch",
+      "isProduct": false
+    },
+    {
+      "title": "Pekmez-Sorten im Vergleich: Dut Pekmezi auf Deutsch",
+      "description": "Was ist Pekmez und was heißt Dut Pekmezi auf Deutsch? Traube, Maulbeere, Johannisbrot, Dattel und Andız im Vergleich: Geschmack und...",
+      "h1": "Pekmez-Sorten im Vergleich: Üzüm, Dut, Keçiboynuzu, Hurma & Andız",
+      "url": "pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html",
+      "image": "assets/pekmez_hero.webp",
+      "category": "Ratgeber & Wissen",
+      "keywords": "pekmez, dut pekmezi auf deutsch, was ist pekmez, maulbeermelasse, traubenmelasse, johannisbrotmelasse, andız pekmezi",
+      "isProduct": false
+    },
+    {
+      "title": "Pekmez-Lebkuchen mit Traubenmelasse Rezept",
+      "description": "Weiche Lebkuchen mit Traubenmelasse statt Honig: einfaches Rezept mit Mandeln, Orange und Lebkuchengewürz für die Adventszeit...",
+      "h1": "Pekmez-Lebkuchen mit Traubenmelasse",
+      "url": "rezept-pekmez-lebkuchen-traubenmelasse.html",
+      "image": "assets/rezept_kekse.webp",
+      "category": "Rezepte & Kulinarik",
+      "keywords": "rezept, lebkuchen, pekmez lebkuchen, traubenmelasse, weihnachtsgebäck, plätzchen, üzüm pekmezi",
+      "isProduct": false
+    },
+    {
+      "title": "Sumaklı Soğan: Zwiebelsalat mit Sumach Rezept",
+      "description": "Roter Zwiebelsalat mit Sumach, Petersilie und Nar Ekşisi – die klassische türkische Beilage zu Kebab und Lahmacun, in 10 Minuten fertig...",
+      "h1": "Sumaklı Soğan: Türkischer Zwiebelsalat mit Sumach",
+      "url": "rezept-sumakli-sogan-zwiebelsalat-sumach.html",
+      "image": "assets/magazin_sumach.webp",
+      "category": "Rezepte & Kulinarik",
+      "keywords": "rezept, sumaklı soğan, zwiebelsalat, sumach, sumak, kebab beilage, türkischer salat",
+      "isProduct": false
+    },
+    {
       "title": "Aetherische Oele - 100% Naturreine Essenzen",
       "description": "Entdecken Sie unsere Kollektion an 100% naturreinen aetherischen Oelen. Von beruhigendem Lavendel bis zu kraeftigem Oregano - die...",
       "h1": "Ätherische Öle",
