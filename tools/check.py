@@ -10,7 +10,8 @@ pages = [p for p in glob.glob("*.html") if p != "rezept_template.html" and not p
 handles = set(open("docs/shop-handles.txt").read().split())
 CLAIM = re.compile(r"\b(heilt|heilen|heilung|wundermittel|antibiotikum|senkt (den )?(blutdruck|blutzucker|cholesterin)|"
                    r"stärkt das immunsystem|gegen krebs|bekämpft|entgiftet|detox-kur|lindert|hilft (bei|gegen)|"
-                   r"neurodermitis|diabetes|nierensteine?|leberreinigung)\b", re.I)
+                   r"neurodermitis|diabetes|nierensteine?|leberreinigung|blutdrucksenk\w*|blutzuckersenk\w*|harntreibend\w*|diuretisch\w*|"
+                   r"antiviral\w*|antibakteriell\w*|entzündungshemmend\w*|krampflösend\w*|immunstärk\w*|immunstimul\w*|entgift\w*|detox\w*|blutreinig\w*)\b", re.I)
 sitemap = open("sitemap.xml").read()
 for p in pages:
     s = open(p, encoding="utf-8").read()
