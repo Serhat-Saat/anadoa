@@ -679,7 +679,7 @@ function initNavigation() {
     },
     {
       "title": "Eukalyptusöl 100% Naturrein (Eucalyptus globulus)",
-      "description": "Der stärkste natürliche Schleimlöser: Echtes Eukalyptusöl (Globulus). Befreit die Atemwege, wirkt antiviral und extrem erfrischend....",
+      "description": "Der stärkste natürliche Schleimlöser: Echtes Eukalyptusöl (Globulus). Klar, frisch und belebend – der Klassiker für die Inhalation....",
       "h1": "Eukalyptusöl",
       "url": "eukalyptusoel.html",
       "image": "assets/eukalyptusoel-anadoa-naturhaus.webp",
@@ -694,7 +694,7 @@ function initNavigation() {
       "url": "fenchel-tee.html",
       "image": "assets/fenchelsamen-tee-anadoa-naturhaus.webp",
       "category": "Natürliche Tees & Kräuter",
-      "keywords": "fencheltee, rezene çayı, fennel tea, fenchelsamen, verdauung, blähungen, krampflösend",
+      "keywords": "fencheltee, rezene çayı, fennel tea, fenchelsamen, verdauung, blähungen, entspannend",
       "isProduct": true
     },
     {
@@ -1019,7 +1019,7 @@ function initNavigation() {
     },
     {
       "title": "Kokosöl Kaltgepresst 100% Nativ (Virgin Coconut Oil)",
-      "description": "Der duftende Alleskönner: Natives Natives Kokosöl. Stark antibakteriell (als Deo), tiefenwirksam für trockene Haare und natürlicher...",
+      "description": "Der duftende Alleskönner: Natives Natives Kokosöl. Stark klärend (als Deo), tiefenwirksam für trockene Haare und natürlicher...",
       "h1": "Kokosöl (Nativ / Virgin)",
       "url": "kokosoel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
@@ -1084,7 +1084,7 @@ function initNavigation() {
       "url": "loewenzahn-tee.html",
       "image": "assets/loewenzahn-tee-anadoa-naturhaus.webp",
       "category": "Natürliche Tees & Kräuter",
-      "keywords": "löwenzahn tee, karahindiba çayı, dandelion tea, leber, entgiftung, verdauungssäfte",
+      "keywords": "löwenzahn tee, karahindiba çayı, dandelion tea, leber, verdauungssäfte",
       "isProduct": true
     },
     {
@@ -1244,7 +1244,7 @@ function initNavigation() {
       "url": "maisbart-tee.html",
       "image": "assets/maisbart-tee-anadoa-naturhaus.webp",
       "category": "Natürliche Tees & Kräuter",
-      "keywords": "maisbart tee, mısır püskülü çayı, corn silk tea, blase, nieren, harntreibend",
+      "keywords": "maisbart tee, mısır püskülü çayı, corn silk tea, blase, nieren",
       "isProduct": true
     },
     {
@@ -1284,7 +1284,7 @@ function initNavigation() {
       "url": "mariendistel-paste.html",
       "image": "assets/mariendistel-paste-anadoa-naturhaus.webp",
       "category": "Traditionelle Pasten (Macun)",
-      "keywords": "mariendistel paste, deve dikeni macunu, milk thistle paste, silymarin, leber, entgiftung",
+      "keywords": "mariendistel paste, deve dikeni macunu, milk thistle paste, silymarin, leber",
       "isProduct": true
     },
     {
@@ -1314,7 +1314,7 @@ function initNavigation() {
       "url": "muskatellersalbeioel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
       "category": "Ätherische Öle",
-      "keywords": "muskatellersalbeiöl, misk adaçayı yağı, clary sage oil, salvia sclarea, frauenöl, krampflösend",
+      "keywords": "muskatellersalbeiöl, misk adaçayı yağı, clary sage oil, salvia sclarea, frauenöl, entspannend",
       "isProduct": true
     },
     {
@@ -1764,7 +1764,7 @@ function initNavigation() {
       "url": "schafgarben-tee.html",
       "image": "assets/schafgarben-tee-anadoa-naturhaus.webp",
       "category": "Natürliche Tees & Kräuter",
-      "keywords": "schafgarbentee, civan perçemi çayı, yarrow tea, achillea millefolium, frauenkraut, krampflösend",
+      "keywords": "schafgarbentee, civan perçemi çayı, yarrow tea, achillea millefolium, frauenkraut, entspannend",
       "isProduct": true
     },
     {
@@ -2249,7 +2249,7 @@ function initNavigation() {
     },
     {
       "title": "Ylang-Ylang Öl 100% Naturrein (Cananga odorata)",
-      "description": "Die Blume der Blumen: Echtes Ylang-Ylang Öl. Wirkt stark blutdrucksenkend, aphrodisierend und tiefenentspannend. Alles zur Anwendung und...",
+      "description": "Die Blume der Blumen: Echtes Ylang-Ylang Öl. Wirkt tiefenentspannend, sinnlich und blumig-süß. Alles zur Anwendung und...",
       "h1": "Ylang-Ylang-Öl",
       "url": "ylang-ylang-oel.html",
       "image": "assets/ylang-ylang-oel-anadoa-naturhaus.webp",
@@ -2404,7 +2404,7 @@ function initNavigation() {
       "url": "kinder-immunsystem-tannenzapfen-propolis.html",
       "image": "assets/magazin_kinder_immunsystem.webp",
       "category": "Ratgeber & Wissen",
-      "keywords": "immunstärke, immunsystem, kinder, pflanzliche, propolis, schwarzkümmelöl, tannenzapfen",
+      "keywords": "kinder, pflanzliche, propolis, schwarzkümmelöl, tannenzapfen",
       "isProduct": false
     },
     {
@@ -2424,7 +2424,7 @@ function initNavigation() {
       "url": "mariendistel-wirkung-leber-entgiftung.html",
       "image": "assets/magazin_mariendistel.webp",
       "category": "Ratgeber & Wissen",
-      "keywords": "entgiftung, kraft, leber, mariendistel, pflanzliche, silymarin, stoffwechsel, wirkung",
+      "keywords": "kraft, leber, mariendistel, pflanzliche, silymarin, stoffwechsel, wirkung",
       "isProduct": false
     },
     {
