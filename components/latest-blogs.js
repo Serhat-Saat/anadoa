@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="anatolische-heilpflanzen-wildkraeuter-alpin-mediterran.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Heilpflanzen Anatoliens: Alpine &amp; mediterrane Wildkräuter" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_anatolische_heilpflanzen_hero.jpg"/>
+                            <img loading="lazy" decoding="async" alt="Heilpflanzen Anatoliens: Alpine &amp; mediterrane Wildkräuter" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_anatolische_heilpflanzen_hero.webp"/>
                         </div>
                         <div class="p-5 flex flex-col flex-grow">
                             <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Etnobotanik &amp; Kräuterkunde</span>
@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="gokova-goldsesam-tahin-superfood-wirkung.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Gökova Goldsesam & Tahin" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_gokova_sesam.png"/>
+                            <img loading="lazy" decoding="async" alt="Gökova Goldsesam & Tahin" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_gokova_sesam.webp"/>
                         </div>
                         <div class="p-5 flex flex-col flex-grow">
                             <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Öle & Superfoods</span>
@@ -56,7 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="gilaburu-saft-wirkung-beere-gesundheit.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Gilaburu Saft: Wirkung, Ernte & Nierensteine" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_gilaburu.png"/>
+                            <img loading="lazy" decoding="async" alt="Gilaburu Saft: Wirkung, Ernte & Nierensteine" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_gilaburu.webp"/>
                         </div>
                         <div class="p-5 flex flex-col flex-grow">
                             <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Melassen & Saft</span>
@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="mariendistel-wirkung-leber-entgiftung.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Mariendistel & Silymarin" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_mariendistel.png"/>
+                            <img loading="lazy" decoding="async" alt="Mariendistel & Silymarin" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_mariendistel.webp"/>
                         </div>
                         <div class="p-5 flex flex-col flex-grow">
                             <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Kaltgepresste Öle</span>

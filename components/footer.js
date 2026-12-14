@@ -10,7 +10,7 @@ const footerHTML = `
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
 <!-- Col 1: Brand & About -->
 <div class="space-y-6 transform">
-<img alt="Anadoa Logo" class="h-20 w-auto brightness-0 invert opacity-90 -ml-2" src="assets/anadoa-logo-1000-500.png"/>
+<img loading="lazy" decoding="async" alt="Anadoa Logo" class="h-20 w-auto brightness-0 invert opacity-90 -ml-2" src="assets/anadoa-logo-1000-500.webp"/>
 <p class="text-white/70 font-light text-sm leading-relaxed pr-4">
                     Anadoa Naturhaus bringt die unberührte Heilkraft der anatolischen Hochebenen direkt zu Ihnen nach Deutschland. Entdecken Sie unsere erlesene Kollektion aus schonend kaltgepressten Premium-Ölen, traditionellen Kräuterpasten (Macun), naturtrüben Bio-Fruchtmelassen (Pekmez) und handverlesenen anatolischen Kräutertees – naturrein, laborgeprüft und mit Liebe für Ihr ganzheitliches Wohlbefinden abgefüllt.
                 </p>
@@ -66,6 +66,7 @@ const footerHTML = `
 <li><a class="hover:text-gold hover:translate-x-1 transform transition-all block" href="impressum.html">Impressum</a></li>
 <li><a class="hover:text-gold hover:translate-x-1 transform transition-all block" href="agb.html">AGB</a></li>
 <li><a class="hover:text-gold hover:translate-x-1 transform transition-all block" href="datenschutz.html">Datenschutz</a></li>
+<li><a class="hover:text-gold hover:translate-x-1 transform transition-all block" href="#" data-cookie-settings>Cookie-Einstellungen</a></li>
 <li><a class="hover:text-gold hover:translate-x-1 transform transition-all block" href="barrierefreiheit.html">Barrierefreiheit</a></li>
 </ul>
 </div>
