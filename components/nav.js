@@ -558,7 +558,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Artischockenblätter Tee kaufen | Enginar Yaprağı Çayı",
+      "title": "Artischockenblätter Tee (Enginar Yaprağı): Zubereitung",
       "description": "Premium Artischockenblätter Tee (Enginar Yaprağı) aus der Ägäis. Ein kräftig-bitterer Kräutertee mit langer Tradition in der mediterranen...",
       "h1": "Artischockenblätter Tee (Enginar Yaprağı)",
       "url": "artischockenblaetter-tee.html",
@@ -568,7 +568,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Atom Tee kaufen | Türkischer Atom Tee mit Ingwer",
+      "title": "Atom Tee: Türkischer Gewürztee mit Ingwer & Zimt",
       "description": "Original türkischer Atom Tee: kraftvolle, wärmende Gewürzmischung aus Ingwer, Zimt, Galgant und Nelken – ein aromatischer Begleiter für die...",
       "h1": "Atom Tee (Türkischer Atom Tee)",
       "url": "atom-tee.html",
@@ -658,7 +658,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Eibischblüten Tee kaufen | Hatmi Çiçeği Çayı",
+      "title": "Eibischblüten Tee – Hatmi Çiçeği auf Deutsch",
       "description": "Getrocknete Eibischblüten (Hatmi Çiçeği) aus Anatolien. Ein milder, schleimstoffreicher Kräutertee, der in Anatolien seit Generationen in...",
       "h1": "Eibischblüten Tee (Hatmi Çiçeği)",
       "url": "eibischblueten-tee.html",
@@ -688,7 +688,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Fencheltee kaufen | Rezene Çayı bei Blähungen",
+      "title": "Fencheltee (Rezene Çayı): Zubereitung & Tipps",
       "description": "Premium Fenchelsamen (Rezene Çayı) aus Anatolien. Der milde, leicht süßliche Klassiker für die ganze Familie – ein wohltuender Begleiter...",
       "h1": "Fencheltee (Rezene)",
       "url": "fenchel-tee.html",
@@ -698,7 +698,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Flohsamenschalen Pulver kaufen | Karnıyarık Tozu",
+      "title": "Flohsamenschalen (Karnıyarık Tozu): Anwendung",
       "description": "Premium Flohsamenschalen Pulver (Karnıyarık Tozu). Die höchste Qualität an pflanzlichen Ballaststoffen für einen gesunden Darm und...",
       "h1": "Flohsamenschalen (Karnıyarık Tozu)",
       "url": "flohsamenschalen.html",
@@ -708,7 +708,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Gelbe Tonerde Zitrone Seife kaufen | Handgemachte Naturseife",
+      "title": "Gelbe Tonerde & Zitrone Seife: Naturseife",
       "description": "Die Perle der Natur: Vitalisierende Seife mit gelber Tonerde und frischer Zitrone. Mildert Pigmentflecken, reinigt tief und strafft die...",
       "h1": "Gelbe Tonerde & Zitrone",
       "url": "gelbe-tonerde-zitrone-seife.html",
@@ -738,8 +738,8 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Original Gilaburu Saft (Schneeball)",
-      "description": "100% purer, traditionell gepresster Gilaburu Saft aus Anatolien – die herb-säuerliche Beere aus Kayseri, naturbelassen und ohne Zusätze.",
+      "title": "Gilaburu Saft – Was ist Gilaburu auf Deutsch?",
+      "description": "Gilaburu auf Deutsch: Gewöhnlicher Schneeball (Viburnum opulus). Herkunft aus Kayseri, Geschmack, Herstellung und Verwendung des Gilaburu...",
       "h1": "100% Purer Gilaburu Saft",
       "url": "gilaburu-saft.html",
       "image": "assets/gilaburu-saft-anadoa-naturhaus.webp",
@@ -748,7 +748,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Granatapfel Seife kaufen | Handgemachte pH-neutrale Seife",
+      "title": "Granatapfel Seife: Handgemachte Naturseife",
       "description": "Natürliche Pflege für Haut und Haar. Die Granatapfel Seife bietet eine sanfte Reinigung, Anti-Aging-Effekte und spürbare Feuchtigkeit...",
       "h1": "Granatapfel Seife",
       "url": "granatapfel-seife.html",
@@ -808,7 +808,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Grüner Tee kaufen | Magischer Grüntee für Stoffwechsel",
+      "title": "Grüner Tee: Sorten, Zubereitung & Genuss",
       "description": "Premium Grüner Tee zur natürlichen Stoffwechselanregung und für antioxidativen Zellschutz. Handverlesene Qualität für den perfekten Fokus.",
       "h1": "Magischer Grüntee",
       "url": "gruener-tee.html",
@@ -818,7 +818,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Naturreiner Hagebutten Pulver kaufen | Natürliche Vitamin-C-Quelle",
+      "title": "Hagebuttenpulver (Kuşburnu): Vitamin-C-Quelle",
       "description": "100% reines, fein gemahlenes Hagebutten Pulver (Kuşburnu) aus Anatolien. Natürliche Vitamin-C-Quelle – Vitamin C trägt zu einer normalen...",
       "h1": "Hagebutten Naturrein Pulver",
       "url": "hagebutten-pulver.html",
@@ -828,7 +828,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Hagebutten Tee kaufen | Kuşburnu Çayı",
+      "title": "Hagebutten Tee – Kuşburnu Çayı auf Deutsch",
       "description": "Traditioneller Hagebutten Tee (Kuşburnu). Hergestellt aus ganzen, schonend getrockneten Wildfrüchten. Säuerlich-frischer Geschmack und...",
       "h1": "Hagebutten Tee (Kuşburnu)",
       "url": "hagebutten-tee.html",
@@ -858,7 +858,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Hibiskus Tee kaufen | Natürlicher Blutdrucksenker",
+      "title": "Hibiskus Tee: Zubereitung, Geschmack & Tipps",
       "description": "Premium Hibiskus Tee (Nar Çiçeği / Hibiscus Sabdariffa). Reich an organischen Säuren und Antioxidantien. Unterstützt das...",
       "h1": "Hibiskus Tee",
       "url": "hibiskus-tee.html",
@@ -888,7 +888,7 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Johannisbrotmelasse kaufen | Keciboynuzu Oezue",
+      "title": "Johannisbrotmelasse (Keçiboynuzu Pekmezi)",
       "description": "Echte anatolische Johannisbrotmelasse (Keciboynuzu Oezue): Kaltgepresst im Vakuumverfahren. Reich an Kalzium, Eisen und frei von...",
       "h1": "Johannisbrotmelasse",
       "url": "johannisbrot-melasse.html",
@@ -908,7 +908,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Kaffee Seife kaufen | Handgemachte pH-neutrale Seife",
+      "title": "Kaffee Seife: Handgemachte Naturseife",
       "description": "Tauchen Sie ein in die erfrischende Welt der Kaffee Seife. Ein natürliches Peeling mit Antioxidantien, das die Haut strafft, reinigt und...",
       "h1": "Kaffee Seife",
       "url": "kaffee-seife.html",
@@ -948,7 +948,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Kamelmilch Seife kaufen | Handgemachte pH Neutrale Seife",
+      "title": "Kamelmilch Seife: Handgemachte Naturseife",
       "description": "Handgemachte Kamelmilch Seife für eine Tiefenreinigung. Reich an Vitaminen und Proteinen. Unterstützt bei Akne, Mitessern und Haarausfall.",
       "h1": "Kamelmilch Seife",
       "url": "kamelmilch-seife.html",
@@ -958,7 +958,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Kamillen Seife kaufen | Handgemachte pH-neutrale Seife",
+      "title": "Kamillen Seife: Milde Naturseife",
       "description": "Die milde Kamillenseife beruhigt und pflegt empfindliche Haut sanft – und reinigt gründlich bei fettiger und unreiner Haut.",
       "h1": "Kamillen Seife",
       "url": "kamillen-seife.html",
@@ -998,7 +998,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Kirschstiel Tee (Kiraz Sapı) kaufen",
+      "title": "Kirschstiel Tee – Kiraz Sapı auf Deutsch",
       "description": "Reine Kirschstiele (Kiraz Sapı) aus Anatolien. Ein milder, traditioneller Kräutertee, der in der türkischen Teekultur seit Generationen...",
       "h1": "Kirschstiel Tee (Kiraz Sapı)",
       "url": "kirschstiel-tee.html",
@@ -1008,7 +1008,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Knoblauch Seife kaufen | Handgemacht pH-neutral Seife",
+      "title": "Knoblauch Seife: Handgemachte Naturseife",
       "description": "Handgemachte Knoblauch Seife für Haar und Haut. Reinigt tief, versorgt intensiv mit Feuchtigkeit und fördert ein gesundes Haarwachstum.",
       "h1": "Knoblauch Seife",
       "url": "knoblauch-seife.html",
@@ -1048,7 +1048,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Lavendeltee kaufen | Lavanta Çayı für Beruhigung",
+      "title": "Lavendeltee (Lavanta Çayı): Zubereitung",
       "description": "Premium Lavendeltee (Lavanta Çayı) aus echten Blüten. Der florale Ruhepol zur Beruhigung von Nerven, bei Stress und leichten...",
       "h1": "Lavendeltee (Lavanta Çayı)",
       "url": "lavendel-tee.html",
@@ -1078,7 +1078,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Löwenzahn Tee kaufen | Karahindiba Çayı",
+      "title": "Löwenzahn Tee – Karahindiba auf Deutsch",
       "description": "Reiner Löwenzahn Tee (Karahindiba) aus Anatolien. Ein angenehm herber Kräutertee mit natürlichen Bitterstoffen und langer Tradition.",
       "h1": "Löwenzahn Tee (Karahindiba)",
       "url": "loewenzahn-tee.html",
@@ -1088,7 +1088,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Lorbeerkernöl Kaltgepresst / Nativ (Laurus nobilis)",
+      "title": "Lorbeerkernöl (Defne Yağı): Anwendung & Herkunft",
       "description": "Das grüne Gold des Orients: Natives Lorbeerkernöl (Defne Tohumu Yağı) aus Anatolien. Entdecken Sie die Kraft der Samen, Blätter und Kerne....",
       "h1": "Lorbeerkernöl",
       "url": "lorbeerkernoel.html",
@@ -1098,7 +1098,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Love Tee kaufen | Aphrodisierende Kräutermischung",
+      "title": "Love Tee: Anatolische Kräutermischung",
       "description": "Sinnlicher Love Tee. Eine meisterhaft komponierte, aphrodisierende Kräutermischung für romantische Abende, Stressabbau und tiefe...",
       "h1": "Love Tee (Spezial Mix)",
       "url": "love-tee.html",
@@ -1108,7 +1108,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Aloe Vera-Seife mit Luffaschwamm kaufen | pH-neutral & Natürlich",
+      "title": "Aloe Vera Seife mit Luffaschwamm",
       "description": "Handgemachte Naturseife mit Aloe Vera und integriertem Luffaschwamm. Spendet Feuchtigkeit, reinigt unreine Haut gründlich und peelt sanft.",
       "h1": "Aloe Vera Luffa Seife",
       "url": "luffa-aloe-vera-seife.html",
@@ -1118,7 +1118,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Arganseife mit Luffaschwamm kaufen | pH Neutrale Naturseife",
+      "title": "Arganseife mit Luffaschwamm",
       "description": "Natürliche, handgemachte Arganseife mit Luffaschwamm. Reduziert Sonnenflecken, spendet intensive Feuchtigkeit und pflegt trockene Haut...",
       "h1": "Arganseife mit Luffa",
       "url": "luffa-argan-seife.html",
@@ -1128,7 +1128,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Eselsmilch-Honig-Seife mit Luffa kaufen | Naturkosmetik",
+      "title": "Eselsmilch-Honig-Seife mit Luffa",
       "description": "Handgemachte pH-neutrale Eselsmilch-Honig-Seife mit Natur-Luffaschwamm. Ideal für trockene, empfindliche Haut. Sanfte Reinigung,...",
       "h1": "Eselsmilch-Honig-Seife",
       "url": "luffa-eselsmilch-honig-seife.html",
@@ -1138,7 +1138,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Eselsmilchseife mit Luffa kaufen | Handgemacht & pH-neutral",
+      "title": "Eselsmilchseife mit Luffaschwamm",
       "description": "Reine, handgemachte Eselsmilchseife mit integriertem Luffaschwamm. Die anatolische Naturpflege für reife, strapazierte Haut. Fördert...",
       "h1": "Eselsmilchseife mit Luffa",
       "url": "luffa-eselsmilch-seife.html",
@@ -1148,7 +1148,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Lavendel-Seife mit Luffaschwamm kaufen | Handgemacht & pH Neutrale",
+      "title": "Lavendelseife mit Luffaschwamm",
       "description": "Pflegende Lavendelseife mit Luffaschwamm. Reinigt die Poren sanft, pflegt empfindliche Haut und verwöhnt mit dem entspannenden Duft von...",
       "h1": "Lavendelseife mit Luffa",
       "url": "luffa-lavendel-seife.html",
@@ -1158,7 +1158,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Lorbeer Seife mit Luffaschwamm kaufen | Handgemacht & pH Neutrale",
+      "title": "Lorbeerseife mit Luffaschwamm",
       "description": "Handgemachte Lorbeer Seife mit integriertem Luffaschwamm. Unterstützt die Zellerneuerung, reduziert Falten und wirkt porenverfeinernd....",
       "h1": "Lorbeer Seife mit Luffa",
       "url": "luffa-lorbeer-seife.html",
@@ -1168,7 +1168,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Orchideen-Seife mit Luffaschwamm kaufen | Handgemacht & pH Neutrale",
+      "title": "Orchideenseife mit Luffaschwamm",
       "description": "Handgemachte, pH-neutrale Orchideenseife mit Luffaschwamm. Bietet sanfte Reinigung, intensive Feuchtigkeitspflege und ein leichtes...",
       "h1": "Orchideenseife mit Luffa",
       "url": "luffa-orchideen-seife.html",
@@ -1178,7 +1178,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Ozean Seife mit Luffaschwamm kaufen | Handgemachte pH Neutrale Seife",
+      "title": "Ozean Seife mit Luffaschwamm",
       "description": "Handgemachte Ozean Seife mit Luffaschwamm. Reinigt porentief, spendet Feuchtigkeit und sorgt für ein klares Hautbild. 100% natürliche...",
       "h1": "Ozean Seife mit Luffa",
       "url": "luffa-ozean-seife.html",
@@ -1188,7 +1188,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Rosenseife mit Luffaschwamm kaufen | pH-neutral & Handgemacht",
+      "title": "Rosenseife mit Luffaschwamm",
       "description": "Handgemachte pH-neutrale Rosenseife mit natürlichem Luffaschwamm. Reinigt sanft, peelt die Haut und spendet intensiv Feuchtigkeit. Mit...",
       "h1": "Rosenseife mit Luffaschwamm",
       "url": "luffa-rosenseife.html",
@@ -1198,7 +1198,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Handgemachte Luffa Seifen kaufen | Natürliches Peeling",
+      "title": "Luffa Seifen: Naturseife mit Peeling-Schwamm",
       "description": "Entdecken Sie handgemachte Seifen mit integriertem Natur-Luffaschwamm. Das perfekte 2-in-1 Pflegeerlebnis aus Reinigung und sanftem...",
       "h1": "Handgemachte Luffa Seifen",
       "url": "luffa-seifen.html",
@@ -1208,7 +1208,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Zitronen Seife mit Luffa kaufen | Handgemachte pH Neutrale Seife",
+      "title": "Zitronenseife mit Luffaschwamm",
       "description": "Handgemachte, pH-neutrale Zitronenseife mit Luffaschwamm. Beugt Akne vor, hellt Pigmentflecken auf und reguliert den Ölhaushalt. Ideal...",
       "h1": "Zitronen Seife mit Luffa",
       "url": "luffa-zitronen-seife.html",
@@ -1238,7 +1238,7 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Maisbart Tee kaufen | Mısır Püskülü",
+      "title": "Maisbart Tee – Mısır Püskülü auf Deutsch",
       "description": "Maisbart Tee (Mısır Püskülü) aus Anatolien. Ein milder, traditioneller Kräutertee, der in der türkischen Teekultur seit Generationen...",
       "h1": "Maisbart Tee (Mısır Püskülü)",
       "url": "maisbart-tee.html",
@@ -1248,7 +1248,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Malvenblüten Tee kaufen | Blaue Ebegümeci",
+      "title": "Malvenblüten Tee – Ebegümeci auf Deutsch",
       "description": "Getrocknete blaue Malvenblüten (Ebegümeci) aus Anatolien. Ein milder, schleimstoffreicher Kräutertee mit langer Tradition in der kalten...",
       "h1": "Malvenblüten Tee (Ebegümeci)",
       "url": "malvenblueten-tee.html",
@@ -1268,7 +1268,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Mango Seife kaufen | Handgemachte pH-neutrale Seife",
+      "title": "Mango Seife: Handgemachte Naturseife",
       "description": "Die Mango Seife, auch Hautverjüngungsseife genannt, ist reich an Vitamin C, spendet trockener Haut Feuchtigkeit und wirkt aufbauend...",
       "h1": "Mango Seife",
       "url": "mango-seife.html",
@@ -1278,7 +1278,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Mariendistel Paste kaufen | Deve Dikeni Macunu",
+      "title": "Mariendistel Paste (Deve Dikeni Macunu)",
       "description": "Mariendistel Paste (Deve Dikeni Macunu) mit Honig: Das traditionelle anatolische Kraeutergemisch zur Unterstuetzung. Mit...",
       "h1": "Mariendistel Paste",
       "url": "mariendistel-paste.html",
@@ -1288,8 +1288,8 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Maulbeeren Melasse (Dut Pekmezi)",
-      "description": "Die Beauty-Molasse aus schwarzen Maulbeeren. Extrem reich an Antioxidantien, Eisen und Resveratrol. Perfekt für Smoothie-Bowls.",
+      "title": "Maulbeermelasse – Dut Pekmezi auf Deutsch",
+      "description": "Dut Pekmezi auf Deutsch: Maulbeermelasse. Herstellung aus anatolischen Maulbeeren, Geschmack, Verwendung in der Küche und Unterschiede zu...",
       "h1": "Maulbeeren Melasse (Dut Pekmezi)",
       "url": "maulbeeren-melasse.html",
       "image": "assets/maulbeeren-melasse-anadoa-naturhaus.webp",
@@ -1338,7 +1338,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Handgemachte Naturseifen kaufen | pH-neutral & Vegan",
+      "title": "Handgemachte Naturseifen aus Anatolien",
       "description": "Entdecken Sie unsere pH-neutralen, handgemachten Naturseifen aus kaltgepressten Ölen. Perfekt für unreine, trockene und empfindliche...",
       "h1": "Naturseifen Kollektion",
       "url": "naturseifen.html",
@@ -1418,7 +1418,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Paste für Frauen | Kadın Macunu kaufen",
+      "title": "Paste für Frauen (Kadın Macunu)",
       "description": "Spezielle Frauenpaste (Kadın Macunu) aus Anatolien. Harmonische Kräutermischung zur sanften Regulation und Stärkung des weiblichen Zyklus.",
       "h1": "Paste für Frauen (Kadın Macunu)",
       "url": "paste-fuer-frauen.html",
@@ -1428,7 +1428,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Paste für Männer | Mesir Macunu kaufen",
+      "title": "Mesir Macunu: Paste für Männer",
       "description": "Traditionelle Mesir Macunu für Männer. Eine kraftvolle anatolische Kräuterpaste zur natürlichen Steigerung von Energie, Ausdauer und...",
       "h1": "Paste für Männer (Mesir Macunu)",
       "url": "paste-fuer-maenner.html",
@@ -1488,7 +1488,7 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Platanen Seife kaufen | Handgemachte pH-neutrale Seife",
+      "title": "Platanen Seife: Milde Naturseife",
       "description": "Handgemachte Platanen Seife (Sycamore). Mild reinigend und pflegend – ideal für trockene und empfindliche Haut. Natürliche Seifenkunst aus...",
       "h1": "Platanen Seife",
       "url": "platanen-seife.html",
@@ -1498,7 +1498,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Reishi & Ectoin Repair-Seife kaufen | Handgemachte pH Neutrale Seife",
+      "title": "Reishi & Ectoin Seife: Naturseife",
       "description": "Handgemachte Reishi & Ectoin Repair-Seife. Intensive Zellpflege und Regeneration mit Anti-Aging-Effekt. Schützt vor oxidativem Stress...",
       "h1": "Reishi & Ectoin Repair-Seife",
       "url": "reishi-seife.html",
@@ -1668,8 +1668,8 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Rosenöl 100% Naturrein (Rosa damascena)",
-      "description": "Entdecken Sie das reinste ätherische Rosenöl (Rose Otto) aus Anatolien. Ein vollständiger Ratgeber zu Wirkung, Anwendung und...",
+      "title": "Rosenöl: Echtes Damaszener Rosenöl aus Isparta",
+      "description": "Echtes Rosenöl aus Isparta: Herstellung aus Damaszener Rosen, Qualität erkennen, Anwendung in der Hautpflege und richtige Verdünnung.",
       "h1": "Rosenöl",
       "url": "rosenoel.html",
       "image": "assets/rosenoel-anadoa-naturhaus.webp",
@@ -1688,7 +1688,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Rosmarin Seife mit Schwarzer Tonerde kaufen | pH-neutrale Seife",
+      "title": "Rosmarin Seife mit Schwarzer Tonerde",
       "description": "Handgemachte Rosmarin Seife mit schwarzer (violetter) Tonerde. Belebende Pflege, reguliert die Talgproduktion und schützt vor...",
       "h1": "Rosmarin & Schwarze Tonerde",
       "url": "rosmarin-seife.html",
@@ -1728,7 +1728,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Salbei Tee kaufen | Adaçayı Naturkunde",
+      "title": "Salbeitee – Adaçayı auf Deutsch: Zubereitung",
       "description": "Traditioneller Salbei Tee (Adaçayı) aus den Bergen Anatoliens. Ein kräftig-aromatischer Kräutertee, in der Türkei einer der beliebtesten...",
       "h1": "Salbei Tee (Adaçayı)",
       "url": "salbei-tee.html",
@@ -1758,7 +1758,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Schafgarbentee kaufen | Civan Perçemi Çayı für Frauen",
+      "title": "Schafgarbentee – Civan Perçemi auf Deutsch",
       "description": "Premium Schafgarbentee (Civan Perçemi) aus Anatolien. Ein traditionelles Frauenkraut mit herb-würzigem Aroma und langer Geschichte in der...",
       "h1": "Schafgarbentee (Civan Perçemi)",
       "url": "schafgarben-tee.html",
@@ -1768,7 +1768,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Scharfe Tarhana Suppe (Ac&#305;l&#305;) kaufen | W&#252;rzig &amp; Fermentiert",
+      "title": "Scharfe Tarhana Suppe (Acılı Tarhana)",
       "description": "Scharfe Tarhana Suppe (Ac&#305;l&#305;) kaufen &#8211; mit Cayennepfeffer &amp; Capia-Paprika fermentiert. Authentisch anatolisch, 100%...",
       "h1": "Scharfe Tarhana Suppe (Acılı)",
       "url": "scharfe-tarhana-suppe.html",
@@ -1778,7 +1778,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Schopflavendel Tee (Karabaş Otu) kaufen",
+      "title": "Schopflavendel Tee – Karabaş Otu auf Deutsch",
       "description": "Seltener Karabaş Otu Tee aus Anatolien. Das Kraut des osmanischen Hofes – ein aromatischer Tee für entspannte, ruhige Momente.",
       "h1": "Schopflavendel Tee (Karabaş Otu)",
       "url": "schopflavendel-tee.html",
@@ -1818,7 +1818,7 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Schwarzkümmelöl für Kinder (Orange) kaufen",
+      "title": "Schwarzkümmelöl für Kinder mit Orange",
       "description": "Natives Schwarzkümmelöl für Kinder, verfeinert mit echtem Orangenöl. Der fruchtige Geschmack überdeckt die Bitterstoffe. Reich an...",
       "h1": "Schwarzk&uuml;mmel&ouml;l f&uuml;r Kinder (Orange)",
       "url": "schwarzkummelol-fuer-kinder.html",
@@ -1828,7 +1828,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Schwarzkümmelöl für Kinder (Erdbeere) kaufen",
+      "title": "Schwarzkümmelöl für Kinder mit Erdbeere",
       "description": "Natives Schwarzkümmelöl aus Ägypten, kindgerecht verfeinert mit echtem Erdbeer-Aroma. Für die problemlose Einnahme der wertvollen...",
       "h1": "Schwarzk&uuml;mmel&ouml;l f&uuml;r Kinder (Erdbeere)",
       "url": "schwarzkummelol-kinder-erdbeer.html",
@@ -1838,7 +1838,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Schwarzkümmelöl mit Minze kaufen",
+      "title": "Schwarzkümmelöl mit Minze: Mild im Geschmack",
       "description": "Kaltgepresstes ägyptisches Schwarzkümmelöl, verfeinert mit echtem Pfefferminzöl. Ideal für sensible Mägen. Angenehm kühlender Abgang,...",
       "h1": "Schwarzk&uuml;mmel&ouml;l mit Minze",
       "url": "schwarzkummelol-mit-minze.html",
@@ -1848,7 +1848,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Schwarzkümmelöl kaufen | Ägyptische Saat",
+      "title": "Schwarzkümmelöl: Herkunft, Anwendung & Qualität",
       "description": "Reines, ungefiltertes Schwarzkümmelöl aus ägyptischer Saat (Nigella Sativa). Kaltgepresst, mit außergewöhnlich hohem Thymochinon-Gehalt....",
       "h1": "Natives Schwarzk&uuml;mmel&ouml;l",
       "url": "schwarzkummelol.html",
@@ -1858,7 +1858,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Senna Blättertee kaufen | Sinameki Çayı für Verdauung",
+      "title": "Sennesblätter Tee (Sinameki): Anwendung",
       "description": "Alexandrische Senna (Sinameki Çayı) aus Anatolien. Ein sehr kräftiges Kraut – nur kurzfristig verwenden und die Hinweise zur Anwendung...",
       "h1": "Alexandrische Senna (Sinameki)",
       "url": "senna-blaettertee.html",
@@ -1888,8 +1888,8 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Spitzwegerich Tee (Sinir Otu) kaufen",
-      "description": "Handverlesener Spitzwegerich Tee. Natürlicher Hustenstiller und Lungenunterstützung. Premium Qualität aus der Türkei.",
+      "title": "Spitzwegerich Tee – Sinir Otu auf Deutsch",
+      "description": "Sinir Otu auf Deutsch heißt Spitzwegerich. Alles über Spitzwegerich Tee: Herkunft, Zubereitung, Geschmack und Tradition in Anatolien.",
       "h1": "Spitzwegerich Tee (Sinir Otu)",
       "url": "spitzwegerich-tee.html",
       "image": "assets/spitzwegerich-tee-anadoa-naturhaus.webp",
@@ -1898,7 +1898,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Süßholzwurzel Tee kaufen | Meyan Kökü Çayı",
+      "title": "Süßholzwurzel Tee – Meyan Kökü auf Deutsch",
       "description": "Naturreine Süßholzwurzel (Meyan Kökü). Der anatolische Balsam für Magen und Atemwege. 50-mal süßer als Zucker, aber ohne Kalorien.",
       "h1": "Süßholzwurzel Tee (Meyan Kökü)",
       "url": "suessholzwurzel-tee.html",
@@ -1998,7 +1998,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Zypressenzapfen Sirup | Tannenzapfen Sirup kaufen",
+      "title": "Zypressenzapfen Sirup (Kozalak Şurubu)",
       "description": "Zypressenzapfen-Sirup: traditionelle anatolische Zubereitung aus echten Cupressus sempervirens Zapfen. Balsamisch, reich an Terpenen, ohne...",
       "h1": "Zypressenzapfen-Sirup",
       "url": "tannenzapfen-sirup.html",
@@ -2008,7 +2008,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Klassische Tarhana Suppe kaufen | Fermentiert & Gesund",
+      "title": "Tarhana Suppe: Was ist Tarhana? Zubereitung",
       "description": "Klassische Tarhana Suppe kaufen – fermentiert, probiotisch und authentisch anatolisch. Jetzt bei Anadoa Naturhaus bestellen. Schnelle...",
       "h1": "Klassische",
       "url": "tarhana-suppe.html",
@@ -2028,7 +2028,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Naturtee & Traditionelle Kräuterkuren kaufen",
+      "title": "Anatolische Kräutertees & Naturtees",
       "description": "Entdecken Sie anatolische Naturtees und Kräutermischungen: Wildgesammelter Atom Tee, Schopflavendel, Kirschstiel und mehr aus reiner...",
       "h1": "Naturtee & Kuren",
       "url": "tee.html",
@@ -2068,7 +2068,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Trägeröle &amp; Basisöle kaufen | 100% Nativ",
+      "title": "Trägeröle & Basisöle: Übersicht & Anwendung",
       "description": "Entdecken Sie unsere naturreinen Trägeröle und Basisöle (Mandelöl, Jojobaöl, Arganöl etc.) – Perfekt zum Mischen mit ätherischen Ölen...",
       "h1": "Kaltgepresste Premium Öle",
       "url": "traegeroele.html",
@@ -2108,8 +2108,8 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Premium Traubenmelasse (Üzüm Pekmezi)",
-      "description": "Kaltgepresste Traubenmelasse aus anatolischer Ernte. 100% zuckerfrei, extrem reich an Eisen, Resveratrol und Kalium. Natürliche Süße.",
+      "title": "Traubenmelasse (Üzüm Pekmezi): Was ist Pekmez?",
+      "description": "Was ist Traubenmelasse (Üzüm Pekmezi)? Herstellung, Geschmack, Verwendung in der Küche – und wo Sie echten anatolischen Pekmez ohne...",
       "h1": "Traubenmelasse (Üzüm Pekmezi)",
       "url": "traubenmelasse.html",
       "image": "assets/product_dekupe-traubenmelasse.webp",
@@ -2118,8 +2118,8 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Türkischer Oregano – Bilyeli Kekik | Natürliche Gewürze",
-      "description": "Aromatische Wildwürze aus den sonnenverwöhnten Bergen der Ägäis. Wilder Bergthymian (Origanum onites) mit intensiv herber Note.",
+      "title": "Türkischer Oregano (Kekik): Oregano oder Thymian?",
+      "description": "Ist Kekik Oregano oder Thymian? Alles über Türkischen Oregano: Unterschiede, Aroma, Verwendung in der Küche und als Kräutertee.",
       "h1": "Türkischer Oregano – Bilyeli Kekik",
       "url": "tuerkischer-oregano.html",
       "image": "assets/tuerkischer-oregano.webp",
@@ -2128,7 +2128,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Udi Hindi Öl für Kinder Kaufen | Mit Orangengeschmack",
+      "title": "Udi Hindi Öl für Kinder mit Orange",
       "description": "Speziell für Kinder: Echtes Udi Hindi Öl (Kust al Hindi) mit fruchtigem Orangenöl, das den herben Geschmack mildert. 100% naturrein.",
       "h1": "Udi Hindi Öl Für Kinder (Mit Orange)",
       "url": "udi-hindi-oel-fuer-kinder.html",
@@ -2138,7 +2138,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Udi Hindi Öl mit Minze Kaufen | Kust al Hindi",
+      "title": "Udi Hindi Öl mit Minze (Kust al Hindi)",
       "description": "Die erfrischende Kraft: Echtes Udi Hindi Öl (Kust al Hindi), verfeinert mit natürlichem Minzöl für eine frische, klare Note.",
       "h1": "Udi Hindi Öl Mit erfrischender Minze",
       "url": "udi-hindi-oel-mit-minze.html",
@@ -2148,7 +2148,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Udi Hindi Öl (Kust al Hindi) Kaufen | 100% Naturreiner Auszug",
+      "title": "Udi Hindi Öl – Kust al Hindi auf Deutsch",
       "description": "Echtes Udi Hindi Öl (Kust-i Bahri / Kust-i Hindi): traditionell hergestellt durch Mazeration der Kostuswurzel in Olivenöl – ein Klassiker...",
       "h1": "Udi Hindi Öl",
       "url": "udi-hindi-oel.html",
@@ -2178,7 +2178,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Wabenhonig Seife kaufen | Handgemachte pH-neutrale Seife",
+      "title": "Wabenhonig Seife: Handgemachte Naturseife",
       "description": "Entdecken Sie die revitalisierende Kraft unserer Wabenhonig Seife für strahlende Haut und gesundes Haar. Feuchtigkeitsspendend,...",
       "h1": "Wabenhonig Seife",
       "url": "wabenhonig-seife.html",
@@ -2218,8 +2218,8 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Weißdorn Essig",
-      "description": "100 % Natur | Lebendiges Herz-Tonikum",
+      "title": "Weißdorn Essig (Alıç Sirkesi): Anwendung",
+      "description": "Weißdorn Essig (Alıç Sirkesi) auf Deutsch erklärt: Herkunft, Herstellung, Geschmack und Anwendung des naturtrüben Essigs aus anatolischen...",
       "h1": "Weißdorn Essig",
       "url": "weissdorn-essig.html",
       "image": "assets/weissdornessig-anadoa-naturhaus.webp",
@@ -2238,7 +2238,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Wintertee kaufen | Natürliche Kräutermischung",
+      "title": "Wintertee: Wärmende Kräutermischung",
       "description": "Anadoa Wintertee. Eine wärmende, harmonische Kräutermischung aus Anatolien für gemütliche, kalte Tage.",
       "h1": "Wintertee (Winter Mix)",
       "url": "wintertee.html",
@@ -2258,7 +2258,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Zaatar Tee kaufen | Zahter Çayı (Schwarzer Thymian)",
+      "title": "Zahter Tee (Schwarzer Thymian): Zubereitung",
       "description": "Zahter (Schwarzer Thymian) aus dem anatolischen Taurusgebirge. Würzig-intensiv, reich an Thymol und Carvacrol – ein Klassiker der...",
       "h1": "Zaatar Tee (Schwarzer Thymian)",
       "url": "zaatar-tee.html",
@@ -2278,7 +2278,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Ziegenmilchseife kaufen | Handgemachte pH-neutrale Seife",
+      "title": "Ziegenmilchseife: Handgemachte Naturseife",
       "description": "Handgemachte pH-neutrale Ziegenmilchseife. Milde Reinigung und intensive Pflege für Gesicht, Haut und Haar. Ideal bei empfindlicher und...",
       "h1": "Ziegenmilchseife",
       "url": "ziegenmilch-seife.html",
@@ -2358,7 +2358,7 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Bittermelone (Kudret Narı): Schutz & Balance für den Magen",
+      "title": "Bittermelone (Kudret Narı): Tradition, Herkunft & Verwendung",
       "description": "Erfahren Sie alles über Bittermelone (Momordica charantia / Kudret Narı): Wie Mazerate in Olivenöl und Honig die Magenschleimhaut,...",
       "h1": "Bittermelone (Kudret Narı): Das anatolische Elixier für den Magen",
       "url": "bittermelone-kudret-nari-wirkung-magen.html",
