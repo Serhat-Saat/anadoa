@@ -69,4 +69,4 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 
 (Haftalık görev buraya ekler: tarih · dosya · PR linki)
 
-- 2026-12-14 · tuerkische-kraeuter-auf-deutsch-lexikon.html · pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html · rezept-pekmez-lebkuchen-traubenmelasse.html · rezept-sumakli-sogan-zwiebelsalat-sumach.html · PR: (link folgt)
+- 2026-12-14 · tuerkische-kraeuter-auf-deutsch-lexikon.html · pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html · rezept-pekmez-lebkuchen-traubenmelasse.html · rezept-sumakli-sogan-zwiebelsalat-sumach.html · PR: https://github.com/Serhat-Saat/anadoa/pull/5
