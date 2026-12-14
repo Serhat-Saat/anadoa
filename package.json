@@ -1,0 +1,11 @@
+{
+  "name": "anadoa-site",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind/tw-main.config.js -i tailwind/input.css -o assets/css/tw-main.css --minify && tailwindcss -c tailwind/tw-typo.config.js -i tailwind/input.css -o assets/css/tw-typo.css --minify && tailwindcss -c tailwind/tw-alt.config.js -i tailwind/input.css -o assets/css/tw-alt.css --minify && tailwindcss -c tailwind/tw-blog.config.js -i tailwind/input.css -o assets/css/tw-blog.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19",
+    "@tailwindcss/typography": "^0.5.16"
+  }
+}

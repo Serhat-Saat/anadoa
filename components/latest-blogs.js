@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <div class="mb-4 md:mb-0">
                         <span class="text-sage font-bold tracking-widest uppercase text-sm mb-2 block">Wissen & Natur</span>
                         <h2 class="text-3xl md:text-4xl font-bold font-serif text-mocha">Entdecken Sie unser Magazin</h2>
-                        <p class="text-ash-light mt-2 max-w-xl">Tauchen Sie ein in die faszinierende Welt der anatolischen Naturheilkunde und erfahren Sie mehr über unsere reinen Zutaten.</p>
+                        <p class="text-ash-light mt-2 max-w-xl">Tauchen Sie ein in die faszinierende Welt der anatolischen Naturkunde und erfahren Sie mehr über unsere reinen Zutaten.</p>
                     </div>
                     <a href="magazin.html" class="inline-flex items-center justify-center px-6 py-3 border-2 border-mocha text-mocha hover:bg-mocha hover:text-white rounded-full font-medium transition-all duration-300 group">
                         Alle Beiträge lesen
@@ -18,15 +18,15 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
                 
                 <div class="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-6 pr-6 md:pr-0 md:grid md:grid-cols-2 lg:grid-cols-4 md:overflow-visible md:pb-0 custom-scrollbar">
-                    <!-- Card 1: Anatolische Heilpflanzen & Alpine Wildkräuter -->
+                    <!-- Card 1: Anatolische Wildpflanzen & Alpine Kräuter -->
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="anatolische-heilpflanzen-wildkraeuter-alpin-mediterran.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Heilpflanzen Anatoliens: Alpine &amp; mediterrane Wildkräuter" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_anatolische_heilpflanzen_hero.jpg"/>
+                            <img loading="lazy" decoding="async" alt="Pflanzen Anatoliens: Alpine &amp; mediterrane Wildkräuter" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_anatolische_heilpflanzen_hero.webp"/>
                         </div>
                         <div class="p-5 flex flex-col flex-grow">
                             <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Etnobotanik &amp; Kräuterkunde</span>
-                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Heilpflanzen Anatoliens: Alpine &amp; mediterrane Wildkräuter</h3>
+                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Pflanzen Anatoliens: Alpine &amp; mediterrane Wildkräuter</h3>
                             <p class="text-ash/70 text-xs mb-4 line-clamp-3 leading-relaxed">Wie Höhenstress im Taurusgebirge Wirkstoffe schärft: 6 Leitpflanzen von Schafgarbe bis Andız-Wacholder, Terpene &amp; Artenschutz.</p>
                             <div class="flex items-center justify-between text-[10px] text-ash-light font-medium mt-auto pt-4 border-t border-earth-light/60">
                                 <span>16. Oktober 2026</span>
@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="gokova-goldsesam-tahin-superfood-wirkung.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Gökova Goldsesam & Tahin" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_gokova_sesam.png"/>
+                            <img loading="lazy" decoding="async" alt="Gökova Goldsesam & Tahin" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_gokova_sesam.webp"/>
                         </div>
                         <div class="p-5 flex flex-col flex-grow">
                             <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Öle & Superfoods</span>
@@ -56,11 +56,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="gilaburu-saft-wirkung-beere-gesundheit.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Gilaburu Saft: Wirkung, Ernte & Nierensteine" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_gilaburu.png"/>
+                            <img loading="lazy" decoding="async" alt="Gilaburu Saft: Wirkung, Ernte & Nierensteine" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_gilaburu.webp"/>
                         </div>
                         <div class="p-5 flex flex-col flex-grow">
                             <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Melassen & Saft</span>
-                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Gilaburu Saft: Wirkung, Ernte & die Kraft für Nieren & Harnwege</h3>
+                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Gilaburu Saft: Herkunft, Ernte & Verwendung</h3>
                             <p class="text-ash/70 text-xs mb-4 line-clamp-3 leading-relaxed">Alles über die anatolische Wunderbeere Gilaburu: Von der frostigen Ernte ve Wasserfermentation bis zur Wirkung bei Nierensteinen.</p>
                             <div class="flex items-center justify-between text-[10px] text-ash-light font-medium mt-auto pt-4 border-t border-earth-light/60">
                                 <span>27. August 2026</span>
@@ -73,12 +73,12 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="mariendistel-wirkung-leber-entgiftung.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Mariendistel & Silymarin" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_mariendistel.png"/>
+                            <img loading="lazy" decoding="async" alt="Mariendistel & Silymarin" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_mariendistel.webp"/>
                         </div>
                         <div class="p-5 flex flex-col flex-grow">
                             <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Kaltgepresste Öle</span>
-                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Mariendistel & Silymarin: Schutz & Regeneration für die Leber</h3>
-                            <p class="text-ash/70 text-xs mb-4 line-clamp-3 leading-relaxed">Wie der Silymarin-Wirkkomplex, Mariendistel-Paste und kaltgepresstes Mariendistelöl die Leber und den Fettstoffwechsel natürlich unterstützen.</p>
+                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Mariendistel & Silymarin: Botanik, Tradition & Inhaltsstoffe</h3>
+                            <p class="text-ash/70 text-xs mb-4 line-clamp-3 leading-relaxed">Botanik, Geschichte und Inhaltsstoffe der Mariendistel – und die traditionelle Mariendistel-Paste.</p>
                             <div class="flex items-center justify-between text-[10px] text-ash-light font-medium mt-auto pt-4 border-t border-earth-light/60">
                                 <span>27. August 2026</span>
                                 <span>7 Min. Lesezeit</span>

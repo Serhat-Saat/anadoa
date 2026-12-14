@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="rezept-anatolische-tarhana-suppe.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Traditionelle Anatolische Tarhana-Suppe" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/rezept_tarhana.png"/>
+                            <img loading="lazy" decoding="async" alt="Traditionelle Anatolische Tarhana-Suppe" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/rezept_tarhana.webp"/>
                             <div class="absolute top-3 right-3 bg-white/90 backdrop-blur text-mocha font-bold text-[10px] py-1 px-2 rounded-full shadow-sm z-20">Suppe / Hauptspeise</div>
                         </div>
                         <div class="p-5 flex flex-col flex-grow justify-between">
@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="rezept-zuckerfreier-schoko-kuchen.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Zuckerfreier Schoko-Kuchen" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/rezept_kuchen.png"/>
+                            <img loading="lazy" decoding="async" alt="Zuckerfreier Schoko-Kuchen" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/rezept_kuchen.webp"/>
                             <div class="absolute top-3 right-3 bg-white/90 backdrop-blur text-mocha font-bold text-[10px] py-1 px-2 rounded-full shadow-sm z-20">Backen / Dessert</div>
                         </div>
                         <div class="p-5 flex flex-col flex-grow justify-between">
@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="rezept-glutenfreies-fladenbrot.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Glutenfreies Fladenbrot" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/rezept_brot.png"/>
+                            <img loading="lazy" decoding="async" alt="Glutenfreies Fladenbrot" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/rezept_brot.webp"/>
                             <div class="absolute top-3 right-3 bg-white/90 backdrop-blur text-mocha font-bold text-[10px] py-1 px-2 rounded-full shadow-sm z-20">Backen / Brot</div>
                         </div>
                         <div class="p-5 flex flex-col flex-grow justify-between">
@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="rezept-vegane-tahin-kekse.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img alt="Vegane Tahin-Kekse" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/rezept_kekse.png"/>
+                            <img loading="lazy" decoding="async" alt="Vegane Tahin-Kekse" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/rezept_kekse.webp"/>
                             <div class="absolute top-3 right-3 bg-white/90 backdrop-blur text-mocha font-bold text-[10px] py-1 px-2 rounded-full shadow-sm z-20">Backen / Kekse</div>
                         </div>
                         <div class="p-5 flex flex-col flex-grow justify-between">
