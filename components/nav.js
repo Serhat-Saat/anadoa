@@ -509,7 +509,7 @@ function initNavigation() {
     },
     {
       "title": "Naturtrüber Apfelessig mit der Mutter: Wirkung & Anwendung Magazin",
-      "description": "Erfahren Sie alles über naturtrüben Apfelessig mit Essigmutter: Warum unpasteurisierter Essig ein probiotisches Kraftpaket für Darm,...",
+      "description": "Alles über naturtrüben Apfelessig mit Essigmutter: Was unpasteurisierten Essig ausmacht, wie die Fermentation abläuft und wie Sie ihn im...",
       "h1": "Naturtrüber Apfelessig mit der Mutter: Das probiotische Elixier",
       "url": "apfelessig-mit-mutter-wirkung-gesundheit.html",
       "image": "assets/magazin_apfelessig.webp",
@@ -559,7 +559,7 @@ function initNavigation() {
     },
     {
       "title": "Artischockenblätter Tee kaufen | Enginar Yaprağı Çayı",
-      "description": "Premium Artischockenblätter Tee (Enginar Yaprağı). Ein extrem starkes Bitterkraut aus der Ägäis zur Reinigung der Leber, Förderung der...",
+      "description": "Premium Artischockenblätter Tee (Enginar Yaprağı) aus der Ägäis. Ein kräftig-bitterer Kräutertee mit langer Tradition in der mediterranen...",
       "h1": "Artischockenblätter Tee (Enginar Yaprağı)",
       "url": "artischockenblaetter-tee.html",
       "image": "assets/artischockenblaetter-tee-anadoa-naturhaus.webp",
@@ -599,7 +599,7 @@ function initNavigation() {
     },
     {
       "title": "Bittermelone Paste mit Honig | Kudret Narı",
-      "description": "Original Kudret Narı (Bittermelone) mit reinem Honig. Das traditionelle Naturheilmittel zur Beruhigung von Magen und Verdauungssystem.",
+      "description": "Original Kudret Narı (Bittermelone) mit reinem Honig. Das traditionelle Naturprodukt zur Beruhigung von Magen und Verdauungssystem.",
       "h1": "Bittermelone Paste mit Honig",
       "url": "bittermelone-paste-honig.html",
       "image": "assets/bittermelone-paste-mit-honig-anadoa-naturhaus.webp",
@@ -609,7 +609,7 @@ function initNavigation() {
     },
     {
       "title": "Bittermelone mit Olivenöl | Kudret Narı",
-      "description": "Bittermelone (Kudret Narı) mazeriert in kaltgepresstem Olivenöl. Natürlicher Balsam für die Magenschleimhaut bei Sodbrennen und Gastritis.",
+      "description": "Bittermelone (Kudret Narı) mazeriert in kaltgepresstem Olivenöl – eine traditionelle anatolische Zubereitung ohne Zuckerzusatz, mild und...",
       "h1": "Bittermelone Paste mit Olivenöl",
       "url": "bittermelone-paste-olivenoel.html",
       "image": "assets/bittermelone_paste_olivenoel.webp",
@@ -619,7 +619,7 @@ function initNavigation() {
     },
     {
       "title": "Borretschöl Kaltgepresst 100% Nativ (Borago officinalis)",
-      "description": "Der Weltmeister bei Neurodermitis: Kaltgepresstes Borretschöl. Liefert über 20% Gamma-Linolensäure (GLA) gegen Juckreiz, Akne und...",
+      "description": "Kaltgepresstes Borretschöl mit über 20% Gamma-Linolensäure (GLA): das reichhaltige Pflegeöl für sehr trockene, empfindliche und zu Juckreiz...",
       "h1": "Borretschöl",
       "url": "borretschoel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
@@ -629,7 +629,7 @@ function initNavigation() {
     },
     {
       "title": "Brokkolisamenöl Kaltgepresst 100% Nativ (Brassica oleracea)",
-      "description": "Der natürliche Silikon-Ersatz für die Haare: Kaltgepresstes Brokkolisamenöl. Stoppt Frizz, sorgt für extremen Glanz ohne zu beschweren...",
+      "description": "Kaltgepresstes Brokkolisamenöl: das natürliche Pflegeöl für Glanz und geschmeidige Längen ohne zu beschweren – auch für reife Haut....",
       "h1": "Brokkolisamenöl",
       "url": "brokkolisamenoel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
@@ -639,7 +639,7 @@ function initNavigation() {
     },
     {
       "title": "Cajeputöl 100% Naturrein (Melaleuca leucadendron)",
-      "description": "Der milde Teebaum: Echtes Cajeputöl. Der Spezialist der Aromatherapie gegen Ohrenschmerzen, Erkältungen bei Kindern und...",
+      "description": "Echtes Cajeputöl: das milde, frische ätherische Öl aus der Teebaum-Familie – für Raumduft, Inhalation und wohltuende Massagen. Anwendung...",
       "h1": "Cajeputöl",
       "url": "cajeputoel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
@@ -668,7 +668,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Lebendige Essige (Sirke) & Detox Elixiere",
+      "title": "Lebendige Essige (Sirke) & Kräuter-Elixiere",
       "description": "Entdecken Sie unsere naturtrüben, unpasteurisierten Essige und Oxymel Elixiere. Traditionell fermentiert, reich an lebenden Kulturen und...",
       "h1": "Lebendige Essige",
       "url": "essig.html",
@@ -689,7 +689,7 @@ function initNavigation() {
     },
     {
       "title": "Fencheltee kaufen | Rezene Çayı bei Blähungen",
-      "description": "Premium Fenchelsamen (Rezene Çayı). Der sanfte Klassiker für die ganze Familie zur Linderung von Magenkrämpfen, Blähungen und Völlegefühl.",
+      "description": "Premium Fenchelsamen (Rezene Çayı) aus Anatolien. Der milde, leicht süßliche Klassiker für die ganze Familie – ein wohltuender Begleiter...",
       "h1": "Fencheltee (Rezene)",
       "url": "fenchel-tee.html",
       "image": "assets/fenchelsamen-tee-anadoa-naturhaus.webp",
@@ -739,7 +739,7 @@ function initNavigation() {
     },
     {
       "title": "Original Gilaburu Saft (Schneeball)",
-      "description": "100% purer, traditionell gepresster Gilaburu Saft aus Anatolien. Das bewährte Naturheilmittel für urologische Gesundheit und die Nieren.",
+      "description": "100% purer, traditionell gepresster Gilaburu Saft aus Anatolien – die herb-säuerliche Beere aus Kayseri, naturbelassen und ohne Zusätze.",
       "h1": "100% Purer Gilaburu Saft",
       "url": "gilaburu-saft.html",
       "image": "assets/gilaburu-saft-anadoa-naturhaus.webp",
@@ -779,7 +779,7 @@ function initNavigation() {
     },
     {
       "title": "Granatapfelsirup | Nar Ekşisi",
-      "description": "Original anatolische Zypressenzapfen Paste mit Honig und Propolis. Das traditionelle Naturheilmittel für freie Atemwege, ideal auch für...",
+      "description": "Original anatolische Zypressenzapfen Paste mit Honig und Propolis. Das traditionelle Naturprodukt für freie Atemwege, ideal auch für...",
       "h1": "Granatapfelsirup | Nar Ekşisi",
       "url": "granatapfelsirup.html",
       "image": "assets/grantapfel-sirup-anadoa-naturhaus.webp",
@@ -868,8 +868,8 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Anadoa Naturhaus | Traditionelle Naturheilkunde &amp; Heilmittel",
-      "description": "Entdecken Sie die reinste Form der anatolischen Naturheilkunde. Premium Kaltpressungen, Zypressenzapfen Paste und Gilaburu Saft für Ihre...",
+      "title": "Anadoa Naturhaus | Traditionelle Naturkunde &amp; Naturprodukt",
+      "description": "Naturprodukte nach anatolischer Tradition: 100% naturreine kaltgepresste Öle, Kräuterpasten, lebendige Essige und Kräuter für Ihr...",
       "h1": "Natur aus Liebe",
       "url": "index.html",
       "image": "assets/hero-background.webp",
@@ -939,7 +939,7 @@ function initNavigation() {
     },
     {
       "title": "Die Wahrheit über Kaltpressung: Warum Temperatur den Unterschied macht Magazin",
-      "description": "Erfahren Sie, warum die echte, temperaturkontrollierte Kaltpressung entscheidend für die Qualität, den Geschmack und die Heilwirkung von...",
+      "description": "Warum die echte, temperaturkontrollierte Kaltpressung entscheidend für Qualität, Geschmack und Inhaltsstoffe von Pflanzenölen ist.",
       "h1": "Die Wahrheit über Kaltpressung: Warum Temperatur den Unterschied macht",
       "url": "kaltpressung-oele-herstellung-qualitaet.html",
       "image": "assets/magazin_4.webp",
@@ -959,7 +959,7 @@ function initNavigation() {
     },
     {
       "title": "Kamillen Seife kaufen | Handgemachte pH-neutrale Seife",
-      "description": "Die beruhigende Kamillenseife lindert Hautreizungen, pflegt sanft und bietet natürlichen Schutz bei Akne und fettiger Haut.",
+      "description": "Die milde Kamillenseife beruhigt und pflegt empfindliche Haut sanft – und reinigt gründlich bei fettiger und unreiner Haut.",
       "h1": "Kamillen Seife",
       "url": "kamillen-seife.html",
       "image": "assets/kamilleseife.webp",
@@ -969,7 +969,7 @@ function initNavigation() {
     },
     {
       "title": "Kamillenöl 100% Naturrein (Echte &amp; Römische Kamille)",
-      "description": "Der sanfte Heiler: Ätherisches Kamillenöl. Wirkt extrem stark gegen Hautentzündungen (Blaue Kamille) und Panik/Stress (Römische...",
+      "description": "Ätherisches Kamillenöl: Blaue Kamille zur Pflege gereizter Haut, Römische Kamille für Ruhe und Entspannung. Mild und vielseitig. Ratgeber...",
       "h1": "Kamillenöl",
       "url": "kamillenoel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
@@ -989,7 +989,7 @@ function initNavigation() {
     },
     {
       "title": "Kinder Sirup Mix | Mit Honig &amp; Propolis",
-      "description": "Original anatolische Zypressenzapfen Paste mit Honig und Propolis. Das traditionelle Naturheilmittel für freie Atemwege, ideal auch für...",
+      "description": "Original anatolische Zypressenzapfen Paste mit Honig und Propolis. Das traditionelle Naturprodukt für freie Atemwege, ideal auch für...",
       "h1": "Anadoa Kinder Sirup Mix",
       "url": "kinder-sirup-mix-mit-honig-propolis.html",
       "image": "assets/kinder-sirup-mix-mit-propolis-anadoa-naturhaus.webp",
@@ -999,7 +999,7 @@ function initNavigation() {
     },
     {
       "title": "Kirschstiel Tee (Kiraz Sapı) kaufen",
-      "description": "Reine Kirschstiele zur sanften Entwässerung und Detox. Das traditionelle Naturheilmittel zur Nierenreinigung und Reduzierung von Ödemen.",
+      "description": "Reine Kirschstiele (Kiraz Sapı) aus Anatolien. Ein milder, traditioneller Kräutertee, der in der türkischen Teekultur seit Generationen...",
       "h1": "Kirschstiel Tee (Kiraz Sapı)",
       "url": "kirschstiel-tee.html",
       "image": "assets/kirschenstaengel-tee-anadoa-naturhaus.webp",
@@ -1029,7 +1029,7 @@ function initNavigation() {
     },
     {
       "title": "Kräutermischung Essig",
-      "description": "Traditionelle Kräutermischung auf Apfelessig-Basis mit Rosmarin, Kirschstielen und erlesenen Heilkräutern. Naturtrüb & unpasteurisiert.",
+      "description": "Traditionelle Kräutermischung auf Apfelessig-Basis mit Rosmarin, Kirschstielen und erlesenen Kräutern. Naturtrüb und unpasteurisiert.",
       "h1": "Kräutermischung Essig",
       "url": "kraeutermischung-essig.html",
       "image": "assets/kraeutermix-essig-detox-essig-anadoa-naturhaus.webp",
@@ -1069,7 +1069,7 @@ function initNavigation() {
     },
     {
       "title": "Leinöl Kaltgepresst 100% Nativ (Omega-3)",
-      "description": "Die stärkste pflanzliche Omega-3-Quelle der Welt: Kaltgepresstes Leinöl. Stoppt Entzündungen im Körper, schützt das Herz und ist extrem...",
+      "description": "Eine der reichsten pflanzlichen Omega-3-Quellen: Kaltgepresstes Leinöl – mild im Geschmack und ideal für Quark, Salate und Müsli.",
       "h1": "Leinöl",
       "url": "leinoel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
@@ -1078,8 +1078,8 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Löwenzahn Tee kaufen | Karahindiba Çayı für Leber Detox",
-      "description": "Reiner Löwenzahn Tee aus Anatolien. Das ultimative Detox-Kraut zur Leberreinigung, Unterstützung der Galle und Entschlackung.",
+      "title": "Löwenzahn Tee kaufen | Karahindiba Çayı",
+      "description": "Reiner Löwenzahn Tee (Karahindiba) aus Anatolien. Ein angenehm herber Kräutertee mit natürlichen Bitterstoffen und langer Tradition.",
       "h1": "Löwenzahn Tee (Karahindiba)",
       "url": "loewenzahn-tee.html",
       "image": "assets/loewenzahn-tee-anadoa-naturhaus.webp",
@@ -1089,7 +1089,7 @@ function initNavigation() {
     },
     {
       "title": "Lorbeerkernöl Kaltgepresst / Nativ (Laurus nobilis)",
-      "description": "Das grüne Heil-Gold des Orients: Natives Lorbeerkernöl (Defne Tohumu Yağı). Entdecken Sie die Kraft der Samen, Blätter und Kerne. 100%...",
+      "description": "Das grüne Gold des Orients: Natives Lorbeerkernöl (Defne Tohumu Yağı) aus Anatolien. Entdecken Sie die Kraft der Samen, Blätter und Kerne....",
       "h1": "Lorbeerkernöl",
       "url": "lorbeerkernoel.html",
       "image": "assets/lorbeerkernoel-100ml-anadoa-naturhaus.webp",
@@ -1109,7 +1109,7 @@ function initNavigation() {
     },
     {
       "title": "Aloe Vera-Seife mit Luffaschwamm kaufen | pH-neutral & Natürlich",
-      "description": "Handgemachte Naturseife mit beruhigender Aloe Vera und integriertem Luffaschwamm. Bietet intensive Feuchtigkeit, lindert Akne und...",
+      "description": "Handgemachte Naturseife mit Aloe Vera und integriertem Luffaschwamm. Spendet Feuchtigkeit, reinigt unreine Haut gründlich und peelt sanft.",
       "h1": "Aloe Vera Luffa Seife",
       "url": "luffa-aloe-vera-seife.html",
       "image": "assets/luffa-aloe-vera-seife.webp",
@@ -1149,7 +1149,7 @@ function initNavigation() {
     },
     {
       "title": "Lavendel-Seife mit Luffaschwamm kaufen | Handgemacht & pH Neutrale",
-      "description": "Entspannende, pH-neutrale Lavendelseife mit Luffaschwamm. Lindert Hautempfindlichkeiten, reinigt verstopfte Poren und reduziert Stress...",
+      "description": "Pflegende Lavendelseife mit Luffaschwamm. Reinigt die Poren sanft, pflegt empfindliche Haut und verwöhnt mit dem entspannenden Duft von...",
       "h1": "Lavendelseife mit Luffa",
       "url": "luffa-lavendel-seife.html",
       "image": "assets/luffa-lavendel-seife.webp",
@@ -1179,7 +1179,7 @@ function initNavigation() {
     },
     {
       "title": "Ozean Seife mit Luffaschwamm kaufen | Handgemachte pH Neutrale Seife",
-      "description": "Handgemachte pH-neutrale Ozean Seife mit Luffaschwamm. Entfernt Toxine, spendet tiefe Feuchtigkeit und wirkt gegen Mitesser und Akne....",
+      "description": "Handgemachte Ozean Seife mit Luffaschwamm. Reinigt porentief, spendet Feuchtigkeit und sorgt für ein klares Hautbild. 100% natürliche...",
       "h1": "Ozean Seife mit Luffa",
       "url": "luffa-ozean-seife.html",
       "image": "assets/luffa-ozean-seife.webp",
@@ -1229,7 +1229,7 @@ function initNavigation() {
     },
     {
       "title": "Wissen aus Anatolien Magazin",
-      "description": "Tauchen Sie ein in die jahrhundertealte Naturheilkunde Anatoliens. Erfahren Sie alles über Kaltpressung, ätherische Öle, Tahin und...",
+      "description": "Tauchen Sie ein in die jahrhundertealte Naturkunde Anatoliens. Erfahren Sie alles über Kaltpressung, ätherische Öle, Tahin und...",
       "h1": "Wissen aus Anatolien",
       "url": "magazin.html",
       "image": "assets/hero-background.webp",
@@ -1239,7 +1239,7 @@ function initNavigation() {
     },
     {
       "title": "Maisbart Tee kaufen | Mısır Püskülü",
-      "description": "Maisbart Tee (Mısır Püskülü) aus Anatolien. Das sanfteste, natürliche Entwässerungsmittel zur Durchspülung von Niere, Blase und Harnwegen.",
+      "description": "Maisbart Tee (Mısır Püskülü) aus Anatolien. Ein milder, traditioneller Kräutertee, der in der türkischen Teekultur seit Generationen...",
       "h1": "Maisbart Tee (Mısır Püskülü)",
       "url": "maisbart-tee.html",
       "image": "assets/maisbart-tee-anadoa-naturhaus.webp",
@@ -1278,7 +1278,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Mariendistel Paste kaufen | Leber Macun",
+      "title": "Mariendistel Paste kaufen | Deve Dikeni Macunu",
       "description": "Mariendistel Paste (Deve Dikeni Macunu) mit Honig: Das traditionelle anatolische Kraeutergemisch zur Unterstuetzung. Mit...",
       "h1": "Mariendistel Paste",
       "url": "mariendistel-paste.html",
@@ -1309,7 +1309,7 @@ function initNavigation() {
     },
     {
       "title": "Muskatellersalbeiöl 100% Naturrein (Salvia sclarea)",
-      "description": "Das wichtigste Frauen-Öl der Aromatherapie: Echtes Muskatellersalbeiöl. Wirkt extrem krampflösend bei Menstruation, lindert...",
+      "description": "Echtes Muskatellersalbeiöl: das warm-krautige ätherische Öl der Aromatherapie für Entspannung, Massage und Raumduft – mit wichtigen...",
       "h1": "Muskatellersalbeiöl",
       "url": "muskatellersalbeioel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
@@ -1329,7 +1329,7 @@ function initNavigation() {
     },
     {
       "title": "Nachtkerzenöl Kaltgepresst 100% Nativ (Oenothera biennis)",
-      "description": "Die medizinische Rettung bei Neurodermitis: Kaltgepresstes Nachtkerzenöl. Extrem reich an Gamma-Linolensäure (GLA). Stoppt starken...",
+      "description": "Kaltgepresstes Nachtkerzenöl, reich an Gamma-Linolensäure (GLA): das Pflegeöl für sehr trockene, empfindliche und schuppige Haut.",
       "h1": "Nachtkerzenöl",
       "url": "nachtkerzenoel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
@@ -1459,7 +1459,7 @@ function initNavigation() {
     },
     {
       "title": "Pfefferminzöl 100% Naturrein (Mentha piperita)",
-      "description": "Der stärkste Frische-Kick der Natur: Echtes Pfefferminzöl. Hilft bei Kopfschmerzen, Müdigkeit und Übelkeit. Ein Ratgeber zur Anwendung.",
+      "description": "Echtes Pfefferminzöl: der stärkste Frische-Kick der Natur – kühlend, belebend und klar. Ein Ratgeber zu Anwendung, Verdünnung und...",
       "h1": "Pfefferminzöl",
       "url": "pfefferminzoel.html",
       "image": "assets/pfefferminzoel-anadoa-naturhaus.webp",
@@ -1639,7 +1639,7 @@ function initNavigation() {
     },
     {
       "title": "Anadoa Naturhaus Rezepte &amp; Kuren",
-      "description": "Entdecken Sie leckere, gesunde und traditionelle anatolische Rezepte sowie heilsame Kuren mit den reinen, naturbelassenen Produkten von...",
+      "description": "Entdecken Sie leckere, gesunde und traditionelle anatolische Rezepte mit den reinen, naturbelassenen Produkten von Anadoa Naturhaus.",
       "h1": "Rezepte aus der Natur",
       "url": "rezepte.html",
       "image": "assets/anadoa-logo-1000-500.webp",
@@ -1728,8 +1728,8 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Salbei Tee kaufen | Adaçayı Naturheilkunde",
-      "description": "Traditioneller Salbei Tee (Adaçayı) aus den Bergen Anatoliens. Das stärkste Kraut gegen Halsschmerzen, Entzündungen und starkes Schwitzen.",
+      "title": "Salbei Tee kaufen | Adaçayı Naturkunde",
+      "description": "Traditioneller Salbei Tee (Adaçayı) aus den Bergen Anatoliens. Ein kräftig-aromatischer Kräutertee, in der Türkei einer der beliebtesten...",
       "h1": "Salbei Tee (Adaçayı)",
       "url": "salbei-tee.html",
       "image": "assets/salbei-tee-anadoa-naturhaus.webp",
@@ -1749,7 +1749,7 @@ function initNavigation() {
     },
     {
       "title": "Sandelholzöl 100% Naturrein (Santalum album)",
-      "description": "Der heilige Duft Indiens: Echtes Sandelholzöl. Wirkt extrem erdend, stark beruhigend bei Panik und luxuriös zellregenerierend....",
+      "description": "Der heilige Duft Indiens: Echtes Sandelholzöl. Warm, erdend und entspannend – ein luxuriöser Begleiter für Hautpflege und Meditation....",
       "h1": "Sandelholzöl",
       "url": "sandelholzoel.html",
       "image": "assets/sandelholzoel-anadoa-naturhaus.webp",
@@ -1759,7 +1759,7 @@ function initNavigation() {
     },
     {
       "title": "Schafgarbentee kaufen | Civan Perçemi Çayı für Frauen",
-      "description": "Premium Schafgarbentee (Civan Perçemi) aus Anatolien. Das ultimative, traditionelle Heilkraut zur Hormonbalance und Linderung von...",
+      "description": "Premium Schafgarbentee (Civan Perçemi) aus Anatolien. Ein traditionelles Frauenkraut mit herb-würzigem Aroma und langer Geschichte in der...",
       "h1": "Schafgarbentee (Civan Perçemi)",
       "url": "schafgarben-tee.html",
       "image": "assets/schafgarben-tee-anadoa-naturhaus.webp",
@@ -1779,7 +1779,7 @@ function initNavigation() {
     },
     {
       "title": "Schopflavendel Tee (Karabaş Otu) kaufen",
-      "description": "Seltener Karabaş Otu Tee aus Anatolien. Das Heilkraut des osmanischen Hofes zur starken Nervenberuhigung, Entspannung und zum Zellschutz.",
+      "description": "Seltener Karabaş Otu Tee aus Anatolien. Das Kraut des osmanischen Hofes – ein aromatischer Tee für entspannte, ruhige Momente.",
       "h1": "Schopflavendel Tee (Karabaş Otu)",
       "url": "schopflavendel-tee.html",
       "image": "assets/schopflavendel-tee-anadoa-naturhaus.webp",
@@ -1799,7 +1799,7 @@ function initNavigation() {
     },
     {
       "title": "Schwarzer Maulbeer-Sirup | Karadut Şurubu",
-      "description": "Original anatolische Zypressenzapfen Paste mit Honig und Propolis. Das traditionelle Naturheilmittel für freie Atemwege, ideal auch für...",
+      "description": "Original anatolische Zypressenzapfen Paste mit Honig und Propolis. Das traditionelle Naturprodukt für freie Atemwege, ideal auch für...",
       "h1": "Schwarzer Maulbeer-Sirup",
       "url": "schwarzer-maulbeersirup.html",
       "image": "assets/schwarze-maulbeere-sirup-anadoa-naturhaus.webp",
@@ -1859,7 +1859,7 @@ function initNavigation() {
     },
     {
       "title": "Senna Blättertee kaufen | Sinameki Çayı für Verdauung",
-      "description": "Alexandrische Senna (Sinameki Çayı). Das stärkste, anatolische Kraut zur akuten, kurzfristigen Behandlung von schwerer Verstopfung....",
+      "description": "Alexandrische Senna (Sinameki Çayı) aus Anatolien. Ein sehr kräftiges Kraut – nur kurzfristig verwenden und die Hinweise zur Anwendung...",
       "h1": "Alexandrische Senna (Sinameki)",
       "url": "senna-blaettertee.html",
       "image": "assets/alexandrische-senna-blaettertee-anadoa-naturhaus.webp",
@@ -1909,7 +1909,7 @@ function initNavigation() {
     },
     {
       "title": "Sumach Pulver (Sumak): Reich an Antioxidantien Magazin",
-      "description": "Erfahren Sie alles über Sumach (Sumak): Das rubinrote anatolische Gewürz mit dem höchsten ORAC-Wert, entzündungshemmenden Tanninen und...",
+      "description": "Alles über Sumach (Sumak): das rubinrote anatolische Gewürz mit sehr hohem ORAC-Wert, reich an Tanninen und mit fruchtig-zitronigem Aroma.",
       "h1": "Sumach Pulver (Sumak): Das zitronig-fruchtige Wundergewürz",
       "url": "sumach-gewuerz-gesundheit-antioxidantien.html",
       "image": "assets/magazin_sumach.webp",
@@ -1999,7 +1999,7 @@ function initNavigation() {
     },
     {
       "title": "Zypressenzapfen Sirup | Tannenzapfen Sirup kaufen",
-      "description": "Zypressenzapfen-Sirup: traditionelles anatolisches Heilmittel aus echten Cupressus sempervirens Zapfen. Balsamisch, reich an Terpenen,...",
+      "description": "Zypressenzapfen-Sirup: traditionelle anatolische Zubereitung aus echten Cupressus sempervirens Zapfen. Balsamisch, reich an Terpenen, ohne...",
       "h1": "Zypressenzapfen-Sirup",
       "url": "tannenzapfen-sirup.html",
       "image": "assets/zypressenzapfen-sirup-anadoa-naturhaus.webp",
@@ -2029,7 +2029,7 @@ function initNavigation() {
     },
     {
       "title": "Naturtee & Traditionelle Kräuterkuren kaufen",
-      "description": "Entdecken Sie anatolische Naturtees & Kräuterkuren: Wildgesammelter Atom Tee, Schopflavendel, Kirschstiel & Detox-Mischungen aus reiner...",
+      "description": "Entdecken Sie anatolische Naturtees und Kräutermischungen: Wildgesammelter Atom Tee, Schopflavendel, Kirschstiel und mehr aus reiner...",
       "h1": "Naturtee & Kuren",
       "url": "tee.html",
       "image": "assets/lavendel_tee.webp",
@@ -2129,7 +2129,7 @@ function initNavigation() {
     },
     {
       "title": "Udi Hindi Öl für Kinder Kaufen | Mit Orangengeschmack",
-      "description": "Speziell für Kinder: Echtes Udi Hindi Öl (Kust al Hindi) mit leckerem Orangenöl. Mildert den herben Geschmack, ideal bei Husten &...",
+      "description": "Speziell für Kinder: Echtes Udi Hindi Öl (Kust al Hindi) mit fruchtigem Orangenöl, das den herben Geschmack mildert. 100% naturrein.",
       "h1": "Udi Hindi Öl Für Kinder (Mit Orange)",
       "url": "udi-hindi-oel-fuer-kinder.html",
       "image": "assets/udi-hindi-oel-mit-orangengeschmack-100ml-anadoa-naturhaus.webp",
@@ -2139,7 +2139,7 @@ function initNavigation() {
     },
     {
       "title": "Udi Hindi Öl mit Minze Kaufen | Kust al Hindi",
-      "description": "Die erfrischende Kraft: Echtes Udi Hindi Öl (Kust al Hindi) verfeinert mit natürlichem Minzöl. Ideal zur Befreiung der Atemwege und bei...",
+      "description": "Die erfrischende Kraft: Echtes Udi Hindi Öl (Kust al Hindi), verfeinert mit natürlichem Minzöl für eine frische, klare Note.",
       "h1": "Udi Hindi Öl Mit erfrischender Minze",
       "url": "udi-hindi-oel-mit-minze.html",
       "image": "assets/udi-hindi-oel-mit-minze-100ml-anadoa-naturhaus.webp",
@@ -2159,7 +2159,7 @@ function initNavigation() {
     },
     {
       "title": "Über Uns – Unsere Geschichte & Philosophie",
-      "description": "Entdecken Sie die reinste Form der anatolischen Naturheilkunde. Premium Kaltpressungen, Zypressenzapfen Paste und Gilaburu Saft für Ihre...",
+      "description": "Entdecken Sie die reinste Form der anatolischen Naturkunde. Premium Kaltpressungen, Zypressenzapfen Paste und Gilaburu Saft für Ihre...",
       "h1": "Über uns",
       "url": "ueber-uns.html",
       "image": "assets/anadoa-naturhaus-shop.webp",
@@ -2189,7 +2189,7 @@ function initNavigation() {
     },
     {
       "title": "Wacholderbeeren Melasse (Andız Pekmezi)",
-      "description": "Andız Pekmezi aus wilden Wacholderzapfen des Taurusgebirges. Starkes Antioxidans, Detox-Unterstützer und traditioneller Lungenbalsam.",
+      "description": "Andız Pekmezi aus wilden Wacholderzapfen des Taurusgebirges. Reich an Antioxidantien, kräftig-würzig und traditionell in der kalten...",
       "h1": "Wacholderbeeren Melasse (Andız)",
       "url": "wacholderbeeren-melasse.html",
       "image": "assets/wacholderbeeren-melasse-anadoa-naturhaus.webp",
@@ -2209,7 +2209,7 @@ function initNavigation() {
     },
     {
       "title": "Weihrauchöl 100% Naturrein (Boswellia)",
-      "description": "Das flüssige Gold der Antike: Echtes Weihrauchöl (Boswellia carterii). Wirkt extrem zellerneuernd, entzündungshemmend und erdend....",
+      "description": "Das flüssige Gold der Antike: Echtes Weihrauchöl (Boswellia carterii). Erdend, beruhigend und pflegend für reife Haut. Ratgeber und...",
       "h1": "Weihrauchöl",
       "url": "weihrauchoel.html",
       "image": "assets/anadoa-logo-1100-1100.webp",
@@ -2239,7 +2239,7 @@ function initNavigation() {
     },
     {
       "title": "Wintertee kaufen | Natürliche Kräutermischung",
-      "description": "Anadoa Wintertee. Eine wärmende, harmonische Kräutermischung aus Anatolien zur Stärkung der Abwehrkräfte an kalten Tagen.",
+      "description": "Anadoa Wintertee. Eine wärmende, harmonische Kräutermischung aus Anatolien für gemütliche, kalte Tage.",
       "h1": "Wintertee (Winter Mix)",
       "url": "wintertee.html",
       "image": "assets/winter-tee-anadoa-naturhaus.webp",
@@ -2259,7 +2259,7 @@ function initNavigation() {
     },
     {
       "title": "Zaatar Tee kaufen | Zahter Çayı (Schwarzer Thymian)",
-      "description": "Zahter (Schwarzer Thymian) aus dem anatolischen Taurusgebirge. Stark antiseptisch, bei Magenproblemen und Entzündungen im Rachen.",
+      "description": "Zahter (Schwarzer Thymian) aus dem anatolischen Taurusgebirge. Würzig-intensiv, reich an Thymol und Carvacrol – ein Klassiker der...",
       "h1": "Zaatar Tee (Schwarzer Thymian)",
       "url": "zaatar-tee.html",
       "image": "assets/zaatar-tee-anadoa-naturhaus.webp",
@@ -2329,7 +2329,7 @@ function initNavigation() {
     },
     {
       "title": "Traditionelle Zypressenzapfen Paste",
-      "description": "Original anatolische Zypressenzapfen Paste mit Honig und Propolis. Das traditionelle Naturheilmittel für freie Atemwege, ideal auch für...",
+      "description": "Original anatolische Zypressenzapfen Paste mit Honig und Propolis. Das traditionelle Naturprodukt für freie Atemwege, ideal auch für...",
       "h1": "Zypressenzapfen Paste",
       "url": "zypressenzapfen-paste.html",
       "image": "assets/zypressenzapfen-paste-anadoa-naturhaus.webp",
@@ -2338,9 +2338,9 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Anatolische Heilpflanzen & Alpine Wildkräuter: Botanischer Leitfaden",
-      "description": "Wissenschaftlich fundierter Leitfaden über alpine und mediterrane Heilpflanzen Anatoliens: Biotope, Terpen- & Bitterstoff-Profile,...",
-      "h1": "Heilpflanzen Anatoliens: Alpine & mediterrane Wildkräuter im botanischen Porträt",
+      "title": "Anatolische Wildpflanzen & Alpine Kräuter: Botanischer Leitfaden",
+      "description": "Botanischer Leitfaden zu alpinen und mediterranen Wildkräutern Anatoliens: Biotope, Terpen- und Bitterstoff-Profile, traditionelle...",
+      "h1": "Pflanzen Anatoliens: Alpine & mediterrane Wildkräuter im botanischen Porträt",
       "url": "anatolische-heilpflanzen-wildkraeuter-alpin-mediterran.html",
       "image": "assets/magazin_anatolische_heilpflanzen_hero.webp",
       "category": "Ratgeber & Wissen",
@@ -2349,7 +2349,7 @@ function initNavigation() {
     },
     {
       "title": "Anatolische Kräuterpasten (Mesir Macunu): Die Kraft der 41 Gewürze",
-      "description": "Erfahren Sie alles über die 500 Jahre alte Mesir-Pasten-Tradition: Wie die Synergie aus 41 ausgewählten Heilkräutern und Gewürzen...",
+      "description": "Alles über die 500 Jahre alte Mesir-Pasten-Tradition aus Manisa: Geschichte, Rezeptur aus 41 Kräutern und Gewürzen, Geschmack und...",
       "h1": "Anatolische Kräuterpasten (Mesir Macunu): Die Kraft der 41 Gewürze",
       "url": "anatolische-kraeuterpasten-mesir-macunu-wirkung.html",
       "image": "assets/magazin_mesir_paste.webp",
@@ -2378,9 +2378,9 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Gilaburu Saft: Wirkung, Ernte & Nierenstein-Erfahrungen",
-      "description": "Erfahren Sie alles über Gilaburu (Viburnum opulus): Von der traditionellen Ernte in Anatolien über die Herstellung von naturbelassenem...",
-      "h1": "Gilaburu Saft: Wirkung, Ernte & die Heilkraft der anatolischen Wunderbeere",
+      "title": "Gilaburu Saft: Herkunft, Ernte & Verwendung",
+      "description": "Alles über Gilaburu (Viburnum opulus): traditionelle Ernte in Anatolien, Herstellung von naturbelassenem Gilaburu Saft, Geschmack und...",
+      "h1": "Gilaburu Saft: Herkunft, Ernte & die Kraft der anatolischen Beere",
       "url": "gilaburu-saft-wirkung-beere-gesundheit.html",
       "image": "assets/magazin_gilaburu.webp",
       "category": "Ratgeber & Wissen",
@@ -2418,9 +2418,9 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Mariendistel & Silymarin: Schutz & Regeneration für die Leber",
-      "description": "Erfahren Sie alles über Mariendistel (Silybum marianum) und den Wirkstoff Silymarin: Wie traditionelle Mariendistel-Paste und...",
-      "h1": "Mariendistel & Silymarin: Die pflanzliche Kraft für Leber & Stoffwechsel",
+      "title": "Mariendistel & Silymarin: Botanik, Tradition & Inhaltsstoffe",
+      "description": "Alles über Mariendistel (Silybum marianum) und Silymarin: Botanik, Tradition, Inhaltsstoffe und die traditionelle anatolische...",
+      "h1": "Mariendistel & Silymarin: Botanik, Tradition & Inhaltsstoffe",
       "url": "mariendistel-wirkung-leber-entgiftung.html",
       "image": "assets/magazin_mariendistel.webp",
       "category": "Ratgeber & Wissen",
@@ -2438,9 +2438,9 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Schwarzkümmelöl auf nüchternen Magen: Wirkung auf Magen, Verdauung & Metabolismus",
+      "title": "Schwarzkümmelöl auf nüchternen Magen: Tradition, Anwendung & Forschung",
       "description": "Erfahren Sie alles über die Wirkung von kaltgepresstem Schwarzkümmelöl morgens auf nüchternen Magen: Magenschleimhautschutz, H. pylori,...",
-      "h1": "Schwarzkümmelöl auf nüchternen Magen: Wirkung auf Magen, Verdauung & Metabolismus",
+      "h1": "Schwarzkümmelöl auf nüchternen Magen: Tradition, Anwendung & Forschung",
       "url": "schwarzkuemmeloel-nuechterner-magen-wirkung-verdauung.html",
       "image": "assets/magazin_schwarzkuemmeloel_nuechtern.webp",
       "category": "Ratgeber & Wissen",
@@ -2449,7 +2449,7 @@ function initNavigation() {
     },
     {
       "title": "Hormonelle Balance & Seed Cycling: Sesam in der Lutealphase",
-      "description": "Seed Cycling für das hormonelle Gleichgewicht: Warum Sesam und Sonnenblumenkerne in der Lutealphase Progesteron stärken, Östrogendominanz...",
+      "description": "Seed Cycling erklärt: Was hinter der Rotation von Sesam und Sonnenblumenkernen in der Lutealphase steckt, was die Forschung sagt und wie...",
       "h1": "Hormonelle Balance und Seed Cycling: Die Rolle von Sesam in der Lutealphase",
       "url": "seed-cycling-sesam-lutealphase-hormonelle-balance.html",
       "image": "assets/magazin_seed_cycling_sesam.webp",

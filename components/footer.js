@@ -12,7 +12,7 @@ const footerHTML = `
 <div class="space-y-6 transform">
 <img loading="lazy" decoding="async" alt="Anadoa Logo" class="h-20 w-auto brightness-0 invert opacity-90 -ml-2" src="assets/anadoa-logo-1000-500.webp"/>
 <p class="text-white/70 font-light text-sm leading-relaxed pr-4">
-                    Anadoa Naturhaus bringt die unberührte Heilkraft der anatolischen Hochebenen direkt zu Ihnen nach Deutschland. Entdecken Sie unsere erlesene Kollektion aus schonend kaltgepressten Premium-Ölen, traditionellen Kräuterpasten (Macun), naturtrüben Bio-Fruchtmelassen (Pekmez) und handverlesenen anatolischen Kräutertees – naturrein, laborgeprüft und mit Liebe für Ihr ganzheitliches Wohlbefinden abgefüllt.
+                    Anadoa Naturhaus bringt die unberührte Kraft der anatolischen Hochebenen direkt zu Ihnen nach Deutschland. Entdecken Sie unsere erlesene Kollektion aus schonend kaltgepressten Premium-Ölen, traditionellen Kräuterpasten (Macun), naturtrüben Bio-Fruchtmelassen (Pekmez) und handverlesenen anatolischen Kräutertees – naturrein, laborgeprüft und mit Liebe für Ihr ganzheitliches Wohlbefinden abgefüllt.
                 </p>
 <div class="flex flex-wrap gap-2 pt-2">
 <a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition-colors shadow-lg" href="https://www.instagram.com/anadoa_naturhaus" target="_blank" rel="noopener" aria-label="Instagram">
