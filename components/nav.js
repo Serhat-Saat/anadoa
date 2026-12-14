@@ -858,7 +858,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Hibiskus Tee kaufen | Natürlicher Blutdrucksenker",
+      "title": "Hibiskus Tee kaufen | Fruchtig-säuerlicher Genuss",
       "description": "Premium Hibiskus Tee (Nar Çiçeği / Hibiscus Sabdariffa). Reich an organischen Säuren und Antioxidantien. Unterstützt das...",
       "h1": "Hibiskus Tee",
       "url": "hibiskus-tee.html",
@@ -1858,7 +1858,7 @@ function initNavigation() {
       "isProduct": true
     },
     {
-      "title": "Senna Blättertee kaufen | Sinameki Çayı für Verdauung",
+      "title": "Senna Blättertee kaufen | Sinameki Çayı aus Anatolien",
       "description": "Alexandrische Senna (Sinameki Çayı) aus Anatolien. Ein sehr kräftiges Kraut – nur kurzfristig verwenden und die Hinweise zur Anwendung...",
       "h1": "Alexandrische Senna (Sinameki)",
       "url": "senna-blaettertee.html",
@@ -2358,7 +2358,7 @@ function initNavigation() {
       "isProduct": false
     },
     {
-      "title": "Bittermelone (Kudret Narı): Schutz & Balance für den Magen",
+      "title": "Bittermelone (Kudret Narı): Tradition, Herkunft & Verwendung",
       "description": "Erfahren Sie alles über Bittermelone (Momordica charantia / Kudret Narı): Wie Mazerate in Olivenöl und Honig die Magenschleimhaut,...",
       "h1": "Bittermelone (Kudret Narı): Das anatolische Elixier für den Magen",
       "url": "bittermelone-kudret-nari-wirkung-magen.html",
