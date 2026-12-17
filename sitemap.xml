@@ -224,7 +224,7 @@
   </url>
   <url>
     <loc>https://www.anadoa.com/granatapfelsirup.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -428,7 +428,7 @@
   </url>
   <url>
     <loc>https://www.anadoa.com/lorbeerkernoel.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -470,7 +470,7 @@
   </url>
   <url>
     <loc>https://www.anadoa.com/luffa-lorbeer-seife.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -512,7 +512,7 @@
   </url>
   <url>
     <loc>https://www.anadoa.com/magazin.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -698,7 +698,7 @@
   </url>
   <url>
     <loc>https://www.anadoa.com/rezepte.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -794,7 +794,7 @@
   </url>
   <url>
     <loc>https://www.anadoa.com/rosmarinoel.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1257,6 +1257,30 @@
   <url>
     <loc>https://www.anadoa.com/rezept-sumakli-sogan-zwiebelsalat-sumach.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.anadoa.com/aleppo-seife-oder-lorbeerseife.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.anadoa.com/rosmarinoel-kopfhaut-anwendung-mischungen.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.anadoa.com/rezept-muhammara-granatapfelsirup.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.anadoa.com/rezept-kisir-bulgursalat-nar-eksisi.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

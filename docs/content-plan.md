@@ -13,8 +13,8 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 
 - [x] Türkische Kräuter auf Deutsch: Das große Lexikon von A bis Z (pillar sayfa; mevcut tüm çay/yağ sayfalarına link) — sorgular: "... auf deutsch", "... almanca" → 2026-12-14 · tuerkische-kraeuter-auf-deutsch-lexikon.html
 - [x] Pekmez-Sorten im Vergleich: Üzüm, Dut, Keçiboynuzu, Hurma & Andız — "dut pekmezi auf deutsch" (232 gösterim), "was ist pekmez" → 2026-12-14 · pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html
-- [ ] Aleppo Seife oder Lorbeerseife? Unterschiede, Herstellung, Anwendung — "aleppo seife" 18.100
-- [ ] Rosmarinöl für die Kopfhaut: Anwendung, Mischungen, Fehler — "rosmarinöl haare" 14.800
+- [x] Aleppo Seife oder Lorbeerseife? Unterschiede, Herstellung, Anwendung — "aleppo seife" 18.100 → 2026-12-17 · aleppo-seife-oder-lorbeerseife.html
+- [x] Rosmarinöl für die Kopfhaut: Anwendung, Mischungen, Fehler — "rosmarinöl haare" 14.800 → 2026-12-17 · rosmarinoel-kopfhaut-anwendung-mischungen.html
 - [ ] Was ist Propolis? Herkunft, Sorten, Verwendung in Anatolien — "propolis" 49.500 (sağlık iddiası YOK)
 - [ ] Rizinusöl für Wimpern & Augenbrauen: Anleitung — "rizinusöl wimpern" 2.900
 - [ ] Ist Kekik Oregano oder Thymian? Türkische Kräuter erklärt — "ist kekik oregano oder thymian"
@@ -42,8 +42,8 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 
 - [x] Pekmez-Lebkuchen: Weihnachtsgebäck mit Traubenmelasse (sezonluk – Aralık'ta önce) → 2026-12-14 · rezept-pekmez-lebkuchen-traubenmelasse.html
 - [x] Sumaklı Soğan: Zwiebelsalat mit Sumach — mağazada "sumaklı soğan salatası" 613 gösterim → 2026-12-14 · rezept-sumakli-sogan-zwiebelsalat-sumach.html
-- [ ] Muhammara mit Granatapfelsirup und Walnüssen
-- [ ] Kısır: Türkischer Bulgursalat mit Nar Ekşisi
+- [x] Muhammara mit Granatapfelsirup und Walnüssen → 2026-12-17 · rezept-muhammara-granatapfelsirup.html
+- [x] Kısır: Türkischer Bulgursalat mit Nar Ekşisi → 2026-12-17 · rezept-kisir-bulgursalat-nar-eksisi.html
 - [ ] Mercimek Çorbası: Rote Linsensuppe mit Sumach-Butter
 - [ ] Baba Ganoush mit Tahin
 - [ ] Fattoush mit Sumach-Dressing
@@ -70,3 +70,4 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 (Haftalık görev buraya ekler: tarih · dosya · PR linki)
 
 - 2026-12-14 · tuerkische-kraeuter-auf-deutsch-lexikon.html · pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html · rezept-pekmez-lebkuchen-traubenmelasse.html · rezept-sumakli-sogan-zwiebelsalat-sumach.html · PR: https://github.com/Serhat-Saat/anadoa/pull/5
+- 2026-12-17 · aleppo-seife-oder-lorbeerseife.html · rosmarinoel-kopfhaut-anwendung-mischungen.html · rezept-muhammara-granatapfelsirup.html · rezept-kisir-bulgursalat-nar-eksisi.html · PR: https://github.com/Serhat-Saat/anadoa/pull/6

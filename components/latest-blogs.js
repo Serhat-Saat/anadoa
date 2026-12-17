@@ -18,7 +18,41 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
                 
                 <div class="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-6 pr-6 md:pr-0 md:grid md:grid-cols-2 lg:grid-cols-4 md:overflow-visible md:pb-0 custom-scrollbar">
-                    <!-- Card 1: Türkische Kräuter auf Deutsch: Das große Lexikon -->
+                    <!-- Card 1: Aleppo-Seife oder Lorbeerseife? Der Unterschied -->
+                    <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="aleppo-seife-oder-lorbeerseife.html">
+                        <div class="relative h-48 overflow-hidden bg-earth-light">
+                            <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
+                            <img loading="lazy" decoding="async" alt="Aleppo-Seife oder Lorbeerseife? Der Unterschied" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/luffa-lorbeerkern-seife.webp"/>
+                        </div>
+                        <div class="p-5 flex flex-col flex-grow">
+                            <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Naturseife &amp; Handwerk</span>
+                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Aleppo-Seife oder Lorbeerseife? Der Unterschied</h3>
+                            <p class="text-ash/70 text-xs mb-4 line-clamp-3 leading-relaxed">Was trennt die syrische Aleppo-Seife von der türkischen Defne Sabunu? Herkunft, Lorbeeröl-Anteil, Anwendung und Lagerung im Vergleich.</p>
+                            <div class="flex items-center justify-between text-[10px] text-ash-light font-medium mt-auto pt-4 border-t border-earth-light/60">
+                                <span>17. Dezember 2026</span>
+                                <span>7 Min. Lesezeit</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Card 2: Rosmarinöl für die Kopfhaut: Anwendung &amp; Mischungen -->
+                    <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="rosmarinoel-kopfhaut-anwendung-mischungen.html">
+                        <div class="relative h-48 overflow-hidden bg-earth-light">
+                            <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
+                            <img loading="lazy" decoding="async" alt="Rosmarinöl für die Kopfhaut: Anwendung &amp; Mischungen" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/rosmarinoel-anadoa-naturhaus.webp"/>
+                        </div>
+                        <div class="p-5 flex flex-col flex-grow">
+                            <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Haarpflege &amp; Öle</span>
+                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Rosmarinöl für die Kopfhaut: Anwendung &amp; Mischungen</h3>
+                            <p class="text-ash/70 text-xs mb-4 line-clamp-3 leading-relaxed">Wie viele Tropfen, welches Trägeröl, wie lange einwirken? Anleitung mit Verdünnungstabelle, drei Mischungen und den häufigsten Fehlern.</p>
+                            <div class="flex items-center justify-between text-[10px] text-ash-light font-medium mt-auto pt-4 border-t border-earth-light/60">
+                                <span>17. Dezember 2026</span>
+                                <span>6 Min. Lesezeit</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Card 3: Türkische Kräuter auf Deutsch: Das große Lexikon -->
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="tuerkische-kraeuter-auf-deutsch-lexikon.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
@@ -35,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         </div>
                     </a>
 
-                    <!-- Card 2: Pekmez-Sorten im Vergleich: Traube, Dut, Johannisbrot &amp; Co. -->
+                    <!-- Card 4: Pekmez-Sorten im Vergleich: Traube, Dut, Johannisbrot &amp; Co. -->
                     <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html">
                         <div class="relative h-48 overflow-hidden bg-earth-light">
                             <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
@@ -48,40 +82,6 @@ document.addEventListener('DOMContentLoaded', () => {
                             <div class="flex items-center justify-between text-[10px] text-ash-light font-medium mt-auto pt-4 border-t border-earth-light/60">
                                 <span>14. Dezember 2026</span>
                                 <span>8 Min. Lesezeit</span>
-                            </div>
-                        </div>
-                    </a>
-
-                    <!-- Card 3: Anatolische Wildpflanzen & Alpine Kräuter -->
-                    <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="anatolische-heilpflanzen-wildkraeuter-alpin-mediterran.html">
-                        <div class="relative h-48 overflow-hidden bg-earth-light">
-                            <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img loading="lazy" decoding="async" alt="Pflanzen Anatoliens: Alpine &amp; mediterrane Wildkräuter" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_anatolische_heilpflanzen_hero.webp"/>
-                        </div>
-                        <div class="p-5 flex flex-col flex-grow">
-                            <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Etnobotanik &amp; Kräuterkunde</span>
-                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Pflanzen Anatoliens: Alpine &amp; mediterrane Wildkräuter</h3>
-                            <p class="text-ash/70 text-xs mb-4 line-clamp-3 leading-relaxed">Wie Höhenstress im Taurusgebirge Wirkstoffe schärft: 6 Leitpflanzen von Schafgarbe bis Andız-Wacholder, Terpene &amp; Artenschutz.</p>
-                            <div class="flex items-center justify-between text-[10px] text-ash-light font-medium mt-auto pt-4 border-t border-earth-light/60">
-                                <span>16. Oktober 2026</span>
-                                <span>12 Min. Lesezeit</span>
-                            </div>
-                        </div>
-                    </a>
-
-                    <!-- Card 4: Gökova Goldsesam -->
-                    <a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 flex flex-col border border-earth-light/50 flex-none w-[85vw] md:w-auto snap-center md:snap-align-none" href="gokova-goldsesam-tahin-superfood-wirkung.html">
-                        <div class="relative h-48 overflow-hidden bg-earth-light">
-                            <div class="absolute inset-0 bg-mocha/5 opacity-10 group-hover:opacity-0 transition-opacity duration-500 z-10"></div>
-                            <img loading="lazy" decoding="async" alt="Gökova Goldsesam & Tahin" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="assets/magazin_gokova_sesam.webp"/>
-                        </div>
-                        <div class="p-5 flex flex-col flex-grow">
-                            <span class="text-[10px] uppercase tracking-widest text-sage font-extrabold mb-2 block">Öle & Superfoods</span>
-                            <h3 class="text-lg font-bold font-serif text-mocha mb-2 group-hover:text-gold transition-colors leading-tight line-clamp-2">Gökova Goldsesam: Warum der ägäische Sesam der wertvollste ist</h3>
-                            <p class="text-ash/70 text-xs mb-4 line-clamp-3 leading-relaxed">Alles über Gökova Altın Susam (Sesamum indicum): Mikroklima, Trockenanbau, Ark of Taste Schutz, Steinmühlen-Tahin & Nährwerte.</p>
-                            <div class="flex items-center justify-between text-[10px] text-ash-light font-medium mt-auto pt-4 border-t border-earth-light/60">
-                                <span>27. August 2026</span>
-                                <span>9 Min. Lesezeit</span>
                             </div>
                         </div>
                     </a>

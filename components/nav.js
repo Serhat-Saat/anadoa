@@ -478,6 +478,46 @@ function initNavigation() {
   // SEARCH_INDEX_START
   const searchIndex = [
     {
+      "title": "Aleppo-Seife oder Lorbeerseife? Der Vergleich",
+      "description": "Aleppo-Seife oder Lorbeerseife? Unterschiede bei Herkunft, Lorbeeröl-Anteil und Herstellung – plus Tipps zu Anwendung, Lagerung und...",
+      "h1": "Aleppo-Seife oder Lorbeerseife? Unterschiede, Herstellung und Anwendung",
+      "url": "aleppo-seife-oder-lorbeerseife.html",
+      "image": "assets/luffa-lorbeerkern-seife.webp",
+      "category": "Ratgeber & Wissen",
+      "keywords": "aleppo seife, lorbeerseife, aleppo seife unterschied, defne sabunu auf deutsch, lorbeerölseife, hatay defne sabunu, aleppo seife anwendung",
+      "isProduct": false
+    },
+    {
+      "title": "Rosmarinöl für die Kopfhaut richtig anwenden",
+      "description": "Rosmarinöl für Haare und Kopfhaut: So verdünnen Sie es richtig, mit Tropfen-Tabelle, drei Mischungen, Anleitung und den häufigsten...",
+      "h1": "Rosmarinöl für die Kopfhaut: Anwendung, Mischungen und häufige Fehler",
+      "url": "rosmarinoel-kopfhaut-anwendung-mischungen.html",
+      "image": "assets/rosmarinoel-anadoa-naturhaus.webp",
+      "category": "Ratgeber & Wissen",
+      "keywords": "rosmarinöl haare, rosmarinöl kopfhaut, rosmarinöl verdünnen, rosmarinöl anwendung haare, biberiye yağı auf deutsch, rosmarinöl mischung, kopfhautmassage öl",
+      "isProduct": false
+    },
+    {
+      "title": "Muhammara: Paprika-Walnuss-Dip Rezept",
+      "description": "Muhammara selber machen: Rezept für den cremigen Dip aus gerösteter Paprika, Walnüssen und Granatapfelsirup. Vegan und in 50 Minuten...",
+      "h1": "Muhammara: Paprika-Walnuss-Dip mit Granatapfelsirup",
+      "url": "rezept-muhammara-granatapfelsirup.html",
+      "image": "assets/magazin_granatapfel.webp",
+      "category": "Rezepte & Kulinarik",
+      "keywords": "muhammara, muhammara rezept, paprika walnuss dip, granatapfelsirup rezept, acuka, nar ekşisi, vegane mezze",
+      "isProduct": false
+    },
+    {
+      "title": "Kısır Rezept: Türkischer Bulgursalat",
+      "description": "Kısır wie aus der türkischen Küche: Bulgursalat mit Paprikamark, vielen Kräutern und Nar Ekşisi. Mit genauen Mengen, Tipps und...",
+      "h1": "Kısır: Türkischer Bulgursalat mit Nar Ekşisi",
+      "url": "rezept-kisir-bulgursalat-nar-eksisi.html",
+      "image": "assets/rezept_salat.webp",
+      "category": "Rezepte & Kulinarik",
+      "keywords": "kısır, kisir rezept, türkischer bulgursalat, bulgursalat rezept, kısır rezept deutsch, nar ekşisi rezept, veganer bulgursalat",
+      "isProduct": false
+    },
+    {
       "title": "Türkische Kräuter auf Deutsch: Lexikon A–Z",
       "description": "Kekik, Adaçayı, Ihlamur & über 40 weitere türkische Kräuter- und Gewürznamen mit deutscher Übersetzung, botanischem Namen und Verwendung...",
       "h1": "Türkische Kräuter auf Deutsch: Das große Lexikon von A bis Z",
