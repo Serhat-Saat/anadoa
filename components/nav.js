@@ -478,6 +478,46 @@ function initNavigation() {
   // SEARCH_INDEX_START
   const searchIndex = [
     {
+      "title": "Was ist Propolis? Herkunft, Sorten & Verwendung",
+      "description": "Was ist Propolis? Wie Bienen das Kittharz herstellen, welche Sorten es gibt und wie Propolis in Anatolien traditionell verwendet wird...",
+      "h1": "Was ist Propolis? Herkunft, Sorten und Verwendung in Anatolien",
+      "url": "was-ist-propolis-herkunft-sorten-verwendung.html",
+      "image": "assets/magazin_kinder_immunsystem.webp",
+      "category": "Ratgeber & Wissen",
+      "keywords": "propolis, was ist propolis, bienenharz, kittharz, rohpropolis, propolis tropfen, arı reçinesi",
+      "isProduct": false
+    },
+    {
+      "title": "Rizinusöl für Wimpern & Augenbrauen: Anleitung",
+      "description": "Rizinusöl auf Wimpern und Augenbrauen richtig auftragen: Schritt-für-Schritt-Anleitung, Mischungen, Fehler und Sicherheitshinweise...",
+      "h1": "Rizinusöl für Wimpern und Augenbrauen: Die Anleitung",
+      "url": "rizinusoel-wimpern-augenbrauen-anleitung.html",
+      "image": "assets/rizinusoel-anadoa-naturhaus.webp",
+      "category": "Ratgeber & Wissen",
+      "keywords": "rizinusöl wimpern, rizinusöl augenbrauen, castor oil, wimpernpflege, hint yağı",
+      "isProduct": false
+    },
+    {
+      "title": "Baba Ganoush mit Tahin Rezept",
+      "description": "Rauchiger Auberginen-Dip mit Tahin, Zitrone und Knoblauch, serviert mit Granatapfelkernen und Granatapfelsirup – vegane Mezze...",
+      "h1": "Baba Ganoush mit Tahin: Rauchiger Auberginen-Dip",
+      "url": "rezept-baba-ganoush-tahin-auberginen-dip.html",
+      "image": "assets/rezept_hummus.webp",
+      "category": "Rezepte & Kulinarik",
+      "keywords": "rezept, baba ganoush, babagannuş, auberginen dip, tahin, mutabbal, mezze",
+      "isProduct": false
+    },
+    {
+      "title": "Mercimek Çorbası: Rote Linsensuppe Rezept",
+      "description": "Türkische rote Linsensuppe wie in der Lokanta: cremig püriert, mit Minz-Pul-Biber-Butter, Sumach und Zitrone serviert...",
+      "h1": "Mercimek Çorbası: Türkische rote Linsensuppe mit Sumach-Butter",
+      "url": "rezept-mercimek-corbasi-rote-linsensuppe-sumach.html",
+      "image": "assets/rezept_tarhana.webp",
+      "category": "Rezepte & Kulinarik",
+      "keywords": "rezept, mercimek çorbası, linsensuppe, rote linsen, türkische suppe, sumach",
+      "isProduct": false
+    },
+    {
       "title": "Türkische Kräuter auf Deutsch: Lexikon A–Z",
       "description": "Kekik, Adaçayı, Ihlamur & über 40 weitere türkische Kräuter- und Gewürznamen mit deutscher Übersetzung, botanischem Namen und Verwendung...",
       "h1": "Türkische Kräuter auf Deutsch: Das große Lexikon von A bis Z",
