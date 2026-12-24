@@ -70,4 +70,4 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 (Haftalık görev buraya ekler: tarih · dosya · PR linki)
 
 - 2026-12-14 · tuerkische-kraeuter-auf-deutsch-lexikon.html · pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html · rezept-pekmez-lebkuchen-traubenmelasse.html · rezept-sumakli-sogan-zwiebelsalat-sumach.html · PR: https://github.com/Serhat-Saat/anadoa/pull/5
-- 2026-12-24 · was-ist-propolis-herkunft-sorten-verwendung.html · rizinusoel-wimpern-augenbrauen-anleitung.html · rezept-mercimek-corbasi-rote-linsensuppe-sumach.html · rezept-baba-ganoush-tahin-auberginen-dip.html · PR: (wird nach PR-Erstellung ergänzt)
+- 2026-12-24 · was-ist-propolis-herkunft-sorten-verwendung.html · rizinusoel-wimpern-augenbrauen-anleitung.html · rezept-mercimek-corbasi-rote-linsensuppe-sumach.html · rezept-baba-ganoush-tahin-auberginen-dip.html · PR: https://github.com/Serhat-Saat/anadoa/pull/7
