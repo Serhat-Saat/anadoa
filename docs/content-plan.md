@@ -15,8 +15,8 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 - [x] Pekmez-Sorten im Vergleich: Üzüm, Dut, Keçiboynuzu, Hurma & Andız — "dut pekmezi auf deutsch" (232 gösterim), "was ist pekmez" → 2026-12-14 · pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html
 - [ ] Aleppo Seife oder Lorbeerseife? Unterschiede, Herstellung, Anwendung — "aleppo seife" 18.100
 - [ ] Rosmarinöl für die Kopfhaut: Anwendung, Mischungen, Fehler — "rosmarinöl haare" 14.800
-- [ ] Was ist Propolis? Herkunft, Sorten, Verwendung in Anatolien — "propolis" 49.500 (sağlık iddiası YOK)
-- [ ] Rizinusöl für Wimpern & Augenbrauen: Anleitung — "rizinusöl wimpern" 2.900
+- [x] Was ist Propolis? Herkunft, Sorten, Verwendung in Anatolien — "propolis" 49.500 (sağlık iddiası YOK) → 2026-12-24 · was-ist-propolis-herkunft-sorten-verwendung.html
+- [x] Rizinusöl für Wimpern & Augenbrauen: Anleitung — "rizinusöl wimpern" 2.900 → 2026-12-24 · rizinusoel-wimpern-augenbrauen-anleitung.html
 - [ ] Ist Kekik Oregano oder Thymian? Türkische Kräuter erklärt — "ist kekik oregano oder thymian"
 - [ ] Sumach (Sumak) erklärt: Was ist das, wie schmeckt es, wofür? — "sumak" 33.100, "was ist sumach"
 - [ ] Ätherische Öle richtig verdünnen: Tabelle für Erwachsene & Kinder — güvenlik içeriği
@@ -44,8 +44,8 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 - [x] Sumaklı Soğan: Zwiebelsalat mit Sumach — mağazada "sumaklı soğan salatası" 613 gösterim → 2026-12-14 · rezept-sumakli-sogan-zwiebelsalat-sumach.html
 - [ ] Muhammara mit Granatapfelsirup und Walnüssen
 - [ ] Kısır: Türkischer Bulgursalat mit Nar Ekşisi
-- [ ] Mercimek Çorbası: Rote Linsensuppe mit Sumach-Butter
-- [ ] Baba Ganoush mit Tahin
+- [x] Mercimek Çorbası: Rote Linsensuppe mit Sumach-Butter → 2026-12-24 · rezept-mercimek-corbasi-rote-linsensuppe-sumach.html
+- [x] Baba Ganoush mit Tahin → 2026-12-24 · rezept-baba-ganoush-tahin-auberginen-dip.html
 - [ ] Fattoush mit Sumach-Dressing
 - [ ] Menemen mit türkischem Oregano
 - [ ] Mercimek Köftesi mit Granatapfelsirup
@@ -70,3 +70,4 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 (Haftalık görev buraya ekler: tarih · dosya · PR linki)
 
 - 2026-12-14 · tuerkische-kraeuter-auf-deutsch-lexikon.html · pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html · rezept-pekmez-lebkuchen-traubenmelasse.html · rezept-sumakli-sogan-zwiebelsalat-sumach.html · PR: https://github.com/Serhat-Saat/anadoa/pull/5
+- 2026-12-24 · was-ist-propolis-herkunft-sorten-verwendung.html · rizinusoel-wimpern-augenbrauen-anleitung.html · rezept-mercimek-corbasi-rote-linsensuppe-sumach.html · rezept-baba-ganoush-tahin-auberginen-dip.html · PR: https://github.com/Serhat-Saat/anadoa/pull/7
