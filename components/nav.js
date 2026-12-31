@@ -518,6 +518,46 @@ function initNavigation() {
       "isProduct": false
     },
     {
+      "title": "Ist Kekik Oregano oder Thymian? Türkische Kräuter erklärt",
+      "description": "Kekik heißt auf Türkisch Oregano und Thymian: İzmir Kekiği, Zahter und Co. mit botanischem Namen, Geschmack und Verwendung...",
+      "h1": "Ist Kekik Oregano oder Thymian? Türkische Kräuter erklärt",
+      "url": "ist-kekik-oregano-oder-thymian.html",
+      "image": "assets/tuerkischer-oregano.webp",
+      "category": "Ratgeber & Wissen",
+      "keywords": "ist kekik oregano oder thymian, kekik auf deutsch, kekik almanca, türkischer oregano, izmir kekiği, zahter, thymian",
+      "isProduct": false
+    },
+    {
+      "title": "Ätherische Öle richtig verdünnen: Tabelle & Sicherheit",
+      "description": "Tropfentabelle für 0,5 bis 3 Prozent, passende Trägeröle und Sicherheitshinweise für Kinder, Schwangerschaft und Zitrusöle...",
+      "h1": "Ätherische Öle richtig verdünnen: Tabelle für Erwachsene & Hinweise für Kinder",
+      "url": "aetherische-oele-richtig-verduennen-tabelle.html",
+      "image": "assets/lavendeloel-anadoa-naturhaus.webp",
+      "category": "Ratgeber & Wissen",
+      "keywords": "ätherische öle verdünnen, verdünnungstabelle, tropfen trägeröl, ätherische öle kinder, uçucu yağ seyreltme",
+      "isProduct": false
+    },
+    {
+      "title": "Fattoush mit Sumach-Dressing Rezept",
+      "description": "Knuspriger Brotsalat mit Tomaten, Gurke, Radieschen und Kräutern im Sumach-Granatapfel-Dressing – vegan und in 30 Minuten fertig...",
+      "h1": "Fattoush: Orientalischer Brotsalat mit Sumach-Dressing",
+      "url": "rezept-fattoush-sumach-dressing.html",
+      "image": "assets/rezept_salat.webp",
+      "category": "Rezepte & Kulinarik",
+      "keywords": "rezept, fattoush, brotsalat, sumach, sumak, nar ekşisi, salat, vegan",
+      "isProduct": false
+    },
+    {
+      "title": "Menemen mit türkischem Oregano Rezept",
+      "description": "Cremiges türkisches Rührei mit Tomaten, Spitzpaprika und Kekik – das klassische Frühstücksgericht in 25 Minuten...",
+      "h1": "Menemen: Türkisches Rührei mit Tomaten und Oregano",
+      "url": "rezept-menemen-tuerkischer-oregano.html",
+      "image": "assets/magazin_thymian_kochen.webp",
+      "category": "Rezepte & Kulinarik",
+      "keywords": "rezept, menemen, türkisches rührei, frühstück, kahvaltı, kekik, oregano",
+      "isProduct": false
+    },
+    {
       "title": "Aetherische Oele - 100% Naturreine Essenzen",
       "description": "Entdecken Sie unsere Kollektion an 100% naturreinen aetherischen Oelen. Von beruhigendem Lavendel bis zu kraeftigem Oregano - die...",
       "h1": "Ätherische Öle",

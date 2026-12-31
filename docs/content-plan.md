@@ -17,9 +17,9 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 - [ ] Rosmarinöl für die Kopfhaut: Anwendung, Mischungen, Fehler — "rosmarinöl haare" 14.800
 - [ ] Was ist Propolis? Herkunft, Sorten, Verwendung in Anatolien — "propolis" 49.500 (sağlık iddiası YOK)
 - [ ] Rizinusöl für Wimpern & Augenbrauen: Anleitung — "rizinusöl wimpern" 2.900
-- [ ] Ist Kekik Oregano oder Thymian? Türkische Kräuter erklärt — "ist kekik oregano oder thymian"
-- [ ] Sumach (Sumak) erklärt: Was ist das, wie schmeckt es, wofür? — "sumak" 33.100, "was ist sumach"
-- [ ] Ätherische Öle richtig verdünnen: Tabelle für Erwachsene & Kinder — güvenlik içeriği
+- [x] Ist Kekik Oregano oder Thymian? Türkische Kräuter erklärt — "ist kekik oregano oder thymian" → 2026-12-31 · ist-kekik-oregano-oder-thymian.html
+- [-] Sumach (Sumak) erklärt: Was ist das, wie schmeckt es, wofür? — "sumak" 33.100, "was ist sumach" → 2026-12-31 übersprungen: Thema existiert bereits (sumach-gewuerz-gesundheit-antioxidantien.html). Besser: bestehenden Beitrag überarbeiten.
+- [x] Ätherische Öle richtig verdünnen: Tabelle für Erwachsene & Kinder — güvenlik içeriği → 2026-12-31 · aetherische-oele-richtig-verduennen-tabelle.html
 - [ ] Hibiskustee zubereiten: heiß, kalt (Cold Brew) & als Eistee — "hibiskustee" 22.200
 - [ ] Tahin oder Tahini? Unterschiede, Lagerung, Qualität erkennen — "tahini" 33.100
 - [ ] Mesir Macunu: Die Geschichte der Paste aus Manisa und das Mesir-Fest — "mesir macunu" 1.300
@@ -46,8 +46,8 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 - [ ] Kısır: Türkischer Bulgursalat mit Nar Ekşisi
 - [ ] Mercimek Çorbası: Rote Linsensuppe mit Sumach-Butter
 - [ ] Baba Ganoush mit Tahin
-- [ ] Fattoush mit Sumach-Dressing
-- [ ] Menemen mit türkischem Oregano
+- [x] Fattoush mit Sumach-Dressing → 2026-12-31 · rezept-fattoush-sumach-dressing.html
+- [x] Menemen mit türkischem Oregano → 2026-12-31 · rezept-menemen-tuerkischer-oregano.html
 - [ ] Mercimek Köftesi mit Granatapfelsirup
 - [ ] Tahini-Dressing: 3 Varianten (Zitrone, Pekmez, Kräuter)
 - [ ] Zahter-Fladenbrot (Zaatarlı Pide)
@@ -70,3 +70,4 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 (Haftalık görev buraya ekler: tarih · dosya · PR linki)
 
 - 2026-12-14 · tuerkische-kraeuter-auf-deutsch-lexikon.html · pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html · rezept-pekmez-lebkuchen-traubenmelasse.html · rezept-sumakli-sogan-zwiebelsalat-sumach.html · PR: https://github.com/Serhat-Saat/anadoa/pull/5
+- 2026-12-31 · ist-kekik-oregano-oder-thymian.html · aetherische-oele-richtig-verduennen-tabelle.html · rezept-fattoush-sumach-dressing.html · rezept-menemen-tuerkischer-oregano.html · PR: (offen, siehe unten)
