@@ -70,4 +70,4 @@ Hacimler aylık Almanya aramasıdır (yaklaşık).
 (Haftalık görev buraya ekler: tarih · dosya · PR linki)
 
 - 2026-12-14 · tuerkische-kraeuter-auf-deutsch-lexikon.html · pekmez-sorten-vergleich-dut-pekmezi-auf-deutsch.html · rezept-pekmez-lebkuchen-traubenmelasse.html · rezept-sumakli-sogan-zwiebelsalat-sumach.html · PR: https://github.com/Serhat-Saat/anadoa/pull/5
-- 2026-12-31 · ist-kekik-oregano-oder-thymian.html · aetherische-oele-richtig-verduennen-tabelle.html · rezept-fattoush-sumach-dressing.html · rezept-menemen-tuerkischer-oregano.html · PR: (offen, siehe unten)
+- 2026-12-31 · ist-kekik-oregano-oder-thymian.html · aetherische-oele-richtig-verduennen-tabelle.html · rezept-fattoush-sumach-dressing.html · rezept-menemen-tuerkischer-oregano.html · PR: https://github.com/Serhat-Saat/anadoa/pull/8
